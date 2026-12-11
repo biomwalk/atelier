@@ -1,0 +1,16 @@
+{
+  "id": "atelier-high-craft",
+  "source": "https://github.com/LemonFace0309/charles-skills",
+  "revision": "local-adaptation:atelier-v2-2026-12-11",
+  "installed_snapshot_sha256": "e5b2f68a48bd68de2a4db0cece9d70084d571facebda91936a3be0caad7390c2",
+  "license_source": {
+    "source": "https://github.com/LemonFace0309/charles-skills",
+    "revision": "4852e8fbbebb1402d5b36ff1015c11918c47085e",
+    "licence": "MIT (with credited CC BY 4.0 material in Unslop)",
+    "notices": "library/sources/LemonFace0309--charles-skills"
+  },
+  "changes": [
+    "Contract reference made location-independent."
+  ],
+  "publication": "Existing installed source snapshot; cache files omitted. Collection/role metadata added without adopting upstream workflow authority."
+}

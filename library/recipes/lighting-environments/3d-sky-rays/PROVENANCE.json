@@ -1,0 +1,14 @@
+{
+  "id": "3d-sky-rays",
+  "source": "https://github.com/MengTo/Skills",
+  "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+  "installed_snapshot_sha256": "751cc6bf553ce60bfc36495e59b05e169cd85a96c7286bd3eab315412f620e0a",
+  "license_source": {
+    "source": "https://github.com/MengTo/Skills",
+    "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+    "licence": "MIT",
+    "notices": "library/sources/MengTo--Skills"
+  },
+  "changes": [],
+  "publication": "Existing installed source snapshot; cache files omitted. Collection/role metadata added without adopting upstream workflow authority."
+}

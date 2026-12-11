@@ -1,0 +1,14 @@
+{
+  "id": "3d-orbit-inspect-demo",
+  "source": "https://github.com/MengTo/Skills",
+  "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+  "installed_snapshot_sha256": "1854af59f0e813312807218815c04fcf03d8f62dd371f1eba011e0f1b44fdd43",
+  "license_source": {
+    "source": "https://github.com/MengTo/Skills",
+    "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+    "licence": "MIT",
+    "notices": "library/sources/MengTo--Skills"
+  },
+  "changes": [],
+  "publication": "Existing installed source snapshot; cache files omitted. Collection/role metadata added without adopting upstream workflow authority."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "ride-particles-and-clouds",
+  "source": "https://github.com/MengTo/Skills",
+  "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+  "installed_snapshot_sha256": "45a12a62cfdfa27dc7f60ce7becfff54cb603462a5b677ccd0c6198615daf1da",
+  "license_source": {
+    "source": "https://github.com/MengTo/Skills",
+    "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+    "licence": "MIT",
+    "notices": "library/sources/MengTo--Skills"
+  },
+  "changes": [],
+  "publication": "Existing installed source snapshot; cache files omitted. Collection/role metadata added without adopting upstream workflow authority."
+}

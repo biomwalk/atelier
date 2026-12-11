@@ -1,0 +1,14 @@
+{
+  "id": "scroll-mesh-survey",
+  "source": "https://github.com/MengTo/Skills",
+  "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+  "installed_snapshot_sha256": "e08a976401b5dd5ab151c17dbe52e1d8178687651a342d81c06367eec5bfeffe",
+  "license_source": {
+    "source": "https://github.com/MengTo/Skills",
+    "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+    "licence": "MIT",
+    "notices": "library/sources/MengTo--Skills"
+  },
+  "changes": [],
+  "publication": "Existing installed source snapshot; cache files omitted. Collection/role metadata added without adopting upstream workflow authority."
+}

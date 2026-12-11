@@ -1,0 +1,14 @@
+{
+  "id": "improve-animations",
+  "source": "https://github.com/emilkowalski/skills",
+  "revision": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+  "installed_snapshot_sha256": "46d4d8b69aa589d042f1bf029f668fb2c957c84715226c7ea720ae9905e6e142",
+  "license_source": {
+    "source": "https://github.com/emilkowalski/skills",
+    "revision": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+    "licence": "MIT",
+    "notices": "library/sources/emilkowalski--skills"
+  },
+  "changes": [],
+  "publication": "Existing installed source snapshot; cache files omitted. Collection/role metadata added without adopting upstream workflow authority."
+}

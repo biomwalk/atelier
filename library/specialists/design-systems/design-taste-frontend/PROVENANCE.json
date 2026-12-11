@@ -1,0 +1,17 @@
+{
+  "id": "design-taste-frontend",
+  "source": "https://github.com/Leonxlnx/taste-skill",
+  "revision": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+  "installed_snapshot_sha256": "16f9c997df57c5af989e7c2ca36b0aede12a9e1e3efc67535ed26ce2dac3428d",
+  "license_source": {
+    "source": "https://github.com/Leonxlnx/taste-skill",
+    "revision": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+    "licence": "MIT",
+    "notices": "library/sources/Leonxlnx--taste-skill"
+  },
+  "changes": [
+    "Atelier v2: narrowed recipe applicability / scoped prototype lifecycle; source snapshot retained in backup.",
+    "Cross-skill relative references updated for the public collection/category layout. Resolve catalogue IDs when installing into a flat directory."
+  ],
+  "publication": "Existing installed source snapshot; cache files omitted. Collection/role metadata added without adopting upstream workflow authority."
+}

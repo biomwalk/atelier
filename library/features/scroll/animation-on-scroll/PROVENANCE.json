@@ -1,0 +1,14 @@
+{
+  "id": "animation-on-scroll",
+  "source": "https://github.com/MengTo/Skills",
+  "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+  "installed_snapshot_sha256": "01a2242c0ec9df7395da6ad1f2033bdd25eb8f59f15367609ea4476a9d6495d1",
+  "license_source": {
+    "source": "https://github.com/MengTo/Skills",
+    "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+    "licence": "MIT",
+    "notices": "library/sources/MengTo--Skills"
+  },
+  "changes": [],
+  "publication": "Existing installed source snapshot; cache files omitted. Collection/role metadata added without adopting upstream workflow authority."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "atelier-polish",
+  "source": "https://github.com/LemonFace0309/charles-skills",
+  "revision": "local-adaptation:atelier-v2-2026-12-11",
+  "installed_snapshot_sha256": "602b8145d9cf4cb4463980b38aeb802f7818c87e1176a47b3a59422937ba88cc",
+  "license_source": {
+    "source": "https://github.com/LemonFace0309/charles-skills",
+    "revision": "4852e8fbbebb1402d5b36ff1015c11918c47085e",
+    "licence": "MIT (with credited CC BY 4.0 material in Unslop)",
+    "notices": "library/sources/LemonFace0309--charles-skills"
+  },
+  "changes": [
+    "Contract reference made location-independent.",
+    "Cross-skill relative references updated for the public collection/category layout. Resolve catalogue IDs when installing into a flat directory."
+  ],
+  "publication": "Existing installed source snapshot; cache files omitted. Collection/role metadata added without adopting upstream workflow authority."
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Atelier Unslop"
+  short_description: "Give generic interfaces a coherent identity"
+  default_prompt: "Use $atelier-unslop for this design task, within the requested scope."

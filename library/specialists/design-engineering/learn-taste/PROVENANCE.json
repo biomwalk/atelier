@@ -1,0 +1,14 @@
+{
+  "id": "learn-taste",
+  "source": "https://github.com/emilkowalski/skills",
+  "revision": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+  "installed_snapshot_sha256": "679d39e82217c1d31ac2a245a7437c81dceea0e378d86a900d30026bebbd46d8",
+  "license_source": {
+    "source": "https://github.com/emilkowalski/skills",
+    "revision": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+    "licence": "MIT",
+    "notices": "library/sources/emilkowalski--skills"
+  },
+  "changes": [],
+  "publication": "Existing installed source snapshot; cache files omitted. Collection/role metadata added without adopting upstream workflow authority."
+}

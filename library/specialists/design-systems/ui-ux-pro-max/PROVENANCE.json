@@ -1,0 +1,14 @@
+{
+  "id": "ui-ux-pro-max",
+  "source": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "revision": "95b29e8302d486bb41278b3e0d3602637d7e059a",
+  "installed_snapshot_sha256": "3ed938b996b758a3bb1c80567a67999e0b6549e0c13c5282bdede3d74fae5369",
+  "license_source": {
+    "source": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "revision": "95b29e8302d486bb41278b3e0d3602637d7e059a",
+    "licence": "MIT",
+    "notices": "library/sources/nextlevelbuilder--ui-ux-pro-max-skill"
+  },
+  "changes": [],
+  "publication": "Existing installed source snapshot; cache files omitted. Collection/role metadata added without adopting upstream workflow authority."
+}

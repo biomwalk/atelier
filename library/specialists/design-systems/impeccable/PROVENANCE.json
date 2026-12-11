@@ -1,0 +1,14 @@
+{
+  "id": "impeccable",
+  "source": "https://github.com/pbakaus/impeccable",
+  "revision": "bc91dceb9443dfa14e8c2f4b1e50cfeb30a8d382",
+  "installed_snapshot_sha256": "bd0aea32d268a6a80da41efecc4188bb216dba09ba2ba45d9e2947367b627c77",
+  "license_source": {
+    "source": "https://github.com/pbakaus/impeccable",
+    "revision": "bc91dceb9443dfa14e8c2f4b1e50cfeb30a8d382",
+    "licence": "Apache-2.0",
+    "notices": "library/sources/pbakaus--impeccable"
+  },
+  "changes": [],
+  "publication": "Existing installed source snapshot; cache files omitted. Collection/role metadata added without adopting upstream workflow authority."
+}

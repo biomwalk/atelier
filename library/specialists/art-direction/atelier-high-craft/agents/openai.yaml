@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atelier High Craft"
+  short_description: "Explore and refine ambitious visual design"
+  default_prompt: "Use $atelier-high-craft for this design task, within the requested scope."
+policy:
+  allow_implicit_invocation: true

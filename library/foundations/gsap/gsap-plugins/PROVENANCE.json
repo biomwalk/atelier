@@ -1,0 +1,14 @@
+{
+  "id": "gsap-plugins",
+  "source": "https://github.com/greensock/gsap-skills",
+  "revision": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+  "installed_snapshot_sha256": "7ed36fe4bf5bdb5d4aa4adc1dd563eaa3cea2780b1c1b90220c112fa6b13e157",
+  "license_source": {
+    "source": "https://github.com/greensock/gsap-skills",
+    "revision": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+    "licence": "MIT",
+    "notices": "library/sources/greensock--gsap-skills"
+  },
+  "changes": [],
+  "publication": "Existing installed source snapshot; cache files omitted. Collection/role metadata added without adopting upstream workflow authority."
+}

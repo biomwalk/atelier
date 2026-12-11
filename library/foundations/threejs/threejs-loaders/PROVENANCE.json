@@ -1,0 +1,14 @@
+{
+  "id": "threejs-loaders",
+  "source": "https://github.com/cloudai-x/threejs-skills",
+  "revision": "0e181866f095b5f06d005133876e926515390d95",
+  "installed_snapshot_sha256": "62faa885fb33f7bb8ea708e4f9309039235d7755dfb07fddcc4607058fa5817d",
+  "license_source": {
+    "source": "https://github.com/cloudai-x/threejs-skills",
+    "revision": "0e181866f095b5f06d005133876e926515390d95",
+    "licence": "MIT",
+    "notices": "library/sources/cloudai-x--threejs-skills"
+  },
+  "changes": [],
+  "publication": "Existing installed source snapshot; cache files omitted. Collection/role metadata added without adopting upstream workflow authority."
+}

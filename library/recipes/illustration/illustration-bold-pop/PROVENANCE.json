@@ -1,0 +1,16 @@
+{
+  "id": "illustration-bold-pop",
+  "source": "https://github.com/MengTo/Skills",
+  "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+  "installed_snapshot_sha256": "c2a4cf9947d5d3f546ffc8c159a225e57d7a53cbd568d45fe7993e1329f0a4c0",
+  "license_source": {
+    "source": "https://github.com/MengTo/Skills",
+    "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+    "licence": "MIT",
+    "notices": "library/sources/MengTo--Skills"
+  },
+  "changes": [
+    "illustration-bold-pop: quoted YAML description"
+  ],
+  "publication": "Existing installed source snapshot; cache files omitted. Collection/role metadata added without adopting upstream workflow authority."
+}

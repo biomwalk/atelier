@@ -1,0 +1,4 @@
+interface:
+  display_name: "Atelier Colour Analysis"
+  short_description: "Measure and improve colour relationships"
+  default_prompt: "Use $atelier-colour-analysis for this design task, within the requested scope."

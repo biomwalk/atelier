@@ -1,0 +1,16 @@
+{
+  "id": "lightning-energy-skill-vfx",
+  "source": "https://github.com/MengTo/Skills",
+  "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+  "installed_snapshot_sha256": "033df989666cce3f7635e9143f4c167955a50bd417c73bcf81711e459b945a45",
+  "license_source": {
+    "source": "https://github.com/MengTo/Skills",
+    "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+    "licence": "MIT",
+    "notices": "library/sources/MengTo--Skills"
+  },
+  "changes": [
+    "lightning-energy-skill-vfx: quoted YAML description"
+  ],
+  "publication": "Existing installed source snapshot; cache files omitted. Collection/role metadata added without adopting upstream workflow authority."
+}

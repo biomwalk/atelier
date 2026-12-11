@@ -1,0 +1,14 @@
+{
+  "id": "threejs-shaders",
+  "source": "https://github.com/cloudai-x/threejs-skills",
+  "revision": "0e181866f095b5f06d005133876e926515390d95",
+  "installed_snapshot_sha256": "70fb7dd19a90bc8694d92b3852b1497a15f76a7da722dd4332fb1e806954f13e",
+  "license_source": {
+    "source": "https://github.com/cloudai-x/threejs-skills",
+    "revision": "0e181866f095b5f06d005133876e926515390d95",
+    "licence": "MIT",
+    "notices": "library/sources/cloudai-x--threejs-skills"
+  },
+  "changes": [],
+  "publication": "Existing installed source snapshot; cache files omitted. Collection/role metadata added without adopting upstream workflow authority."
+}

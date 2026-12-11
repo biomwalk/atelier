@@ -1,0 +1,14 @@
+{
+  "id": "threejs-textures",
+  "source": "https://github.com/cloudai-x/threejs-skills",
+  "revision": "0e181866f095b5f06d005133876e926515390d95",
+  "installed_snapshot_sha256": "abe21ec68f0b3154f3c4682a77d9211cc3d03d01aa99279a63d473466a9d9b79",
+  "license_source": {
+    "source": "https://github.com/cloudai-x/threejs-skills",
+    "revision": "0e181866f095b5f06d005133876e926515390d95",
+    "licence": "MIT",
+    "notices": "library/sources/cloudai-x--threejs-skills"
+  },
+  "changes": [],
+  "publication": "Existing installed source snapshot; cache files omitted. Collection/role metadata added without adopting upstream workflow authority."
+}

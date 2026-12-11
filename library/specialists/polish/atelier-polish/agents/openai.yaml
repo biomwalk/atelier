@@ -1,0 +1,4 @@
+interface:
+  display_name: "Atelier Polish"
+  short_description: "Refine detail, states, and visual finish"
+  default_prompt: "Use $atelier-polish for this design task, within the requested scope."

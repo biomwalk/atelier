@@ -1,0 +1,16 @@
+{
+  "id": "atelier-hero-mockups",
+  "source": "https://github.com/LemonFace0309/charles-skills",
+  "revision": "local-adaptation:atelier-v2-2026-12-11",
+  "installed_snapshot_sha256": "7997b74ebf9d8757f68f820ff2574b9ee96a8d3000fd1e3eb3c4664aed4af29a",
+  "license_source": {
+    "source": "https://github.com/LemonFace0309/charles-skills",
+    "revision": "4852e8fbbebb1402d5b36ff1015c11918c47085e",
+    "licence": "MIT (with credited CC BY 4.0 material in Unslop)",
+    "notices": "library/sources/LemonFace0309--charles-skills"
+  },
+  "changes": [
+    "Contract reference made location-independent."
+  ],
+  "publication": "Existing installed source snapshot; cache files omitted. Collection/role metadata added without adopting upstream workflow authority."
+}

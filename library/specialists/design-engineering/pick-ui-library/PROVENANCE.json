@@ -1,0 +1,14 @@
+{
+  "id": "pick-ui-library",
+  "source": "https://github.com/emilkowalski/skills",
+  "revision": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+  "installed_snapshot_sha256": "33d95da63955410f98ba9ba9e4021c6613c4880524caeb221591f458b4dfa397",
+  "license_source": {
+    "source": "https://github.com/emilkowalski/skills",
+    "revision": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+    "licence": "MIT",
+    "notices": "library/sources/emilkowalski--skills"
+  },
+  "changes": [],
+  "publication": "Existing installed source snapshot; cache files omitted. Collection/role metadata added without adopting upstream workflow authority."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "find-animation-opportunities",
+  "source": "https://github.com/emilkowalski/skills",
+  "revision": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+  "installed_snapshot_sha256": "38a63c289f8df7f36c9809b21a00e8ab270b8b84ef665b45cef07b4b914c0398",
+  "license_source": {
+    "source": "https://github.com/emilkowalski/skills",
+    "revision": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+    "licence": "MIT",
+    "notices": "library/sources/emilkowalski--skills"
+  },
+  "changes": [],
+  "publication": "Existing installed source snapshot; cache files omitted. Collection/role metadata added without adopting upstream workflow authority."
+}

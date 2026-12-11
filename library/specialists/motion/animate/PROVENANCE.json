@@ -1,0 +1,16 @@
+{
+  "id": "animate",
+  "source": "https://github.com/emilkowalski/skills",
+  "revision": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+  "installed_snapshot_sha256": "5135a486218e372eac43df2ce5f8bfa22c84b8c36c3af684a9bfde8254711be7",
+  "license_source": {
+    "source": "https://github.com/emilkowalski/skills",
+    "revision": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+    "licence": "MIT",
+    "notices": "library/sources/emilkowalski--skills"
+  },
+  "changes": [
+    "Cross-skill relative references updated for the public collection/category layout. Resolve catalogue IDs when installing into a flat directory."
+  ],
+  "publication": "Existing installed source snapshot; cache files omitted. Collection/role metadata added without adopting upstream workflow authority."
+}

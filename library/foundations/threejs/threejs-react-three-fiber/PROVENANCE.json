@@ -1,0 +1,14 @@
+{
+  "id": "threejs-react-three-fiber",
+  "source": "https://github.com/cloudai-x/threejs-skills",
+  "revision": "0e181866f095b5f06d005133876e926515390d95",
+  "installed_snapshot_sha256": "75458ee6d1f2d23bbdaa99231bd0edad6e1a60cb8ab8ae5a8d092a3b4cd29d40",
+  "license_source": {
+    "source": "https://github.com/cloudai-x/threejs-skills",
+    "revision": "0e181866f095b5f06d005133876e926515390d95",
+    "licence": "MIT",
+    "notices": "library/sources/cloudai-x--threejs-skills"
+  },
+  "changes": [],
+  "publication": "Existing installed source snapshot; cache files omitted. Collection/role metadata added without adopting upstream workflow authority."
+}

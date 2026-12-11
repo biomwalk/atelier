@@ -1,0 +1,16 @@
+{
+  "id": "ice-frost-skill-vfx",
+  "source": "https://github.com/MengTo/Skills",
+  "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+  "installed_snapshot_sha256": "9d1fea6dc2dbb43cd195a55c2f2c95a8b8b2c31b3efeed73d8b93bdfd65067ae",
+  "license_source": {
+    "source": "https://github.com/MengTo/Skills",
+    "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+    "licence": "MIT",
+    "notices": "library/sources/MengTo--Skills"
+  },
+  "changes": [
+    "ice-frost-skill-vfx: quoted YAML description"
+  ],
+  "publication": "Existing installed source snapshot; cache files omitted. Collection/role metadata added without adopting upstream workflow authority."
+}

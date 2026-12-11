@@ -1,0 +1,4 @@
+interface:
+  display_name: "Atelier Interaction Design"
+  short_description: "Connect motion, feedback, and task completion"
+  default_prompt: "Use $atelier-interaction-design for this design task, within the requested scope."

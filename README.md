@@ -27,11 +27,11 @@ Atelier maintains two distinct collections:
 
 The project's design system takes precedence over personal taste, which takes precedence over general library defaults. Inferred preferences stay separate from preferences you have confirmed.
 
-“Ingest this” routes new material through classification, duplicate checks, source pinning, review and routing evaluations before making it available. The [catalogue](skills/atelier/INDEX.md) is the entry point for finding supporting capabilities; [library notes](docs/library.md) explain how they fit together.
+“Ingest this” routes new material through classification, duplicate checks, source pinning, review and routing evaluations before making it available. Browse the [organised library](library/INDEX.md) for foundations, specialists, reusable features, recipes and workflows. The [catalogue](skills/atelier/INDEX.md) records routing and provenance; [library notes](docs/library.md) explain how to choose between overlapping resources.
 
 ## Use
 
-Copy the coordinator and role directories under `skills/` into your agent's skills directory. Add supporting specialists as needed. Reusable features live under `library/features/<category>/`; copy each selected feature folder into the same flat installed skills directory for discovery. Merge existing installations deliberately rather than overwriting a curated library.
+Copy the coordinator and role directories under `skills/` into your agent's skills directory. Add supporting specialists as needed. Supporting capabilities live under `library/<collection>/<category>/`; copy each selected skill folder into the same flat installed skills directory for discovery. Merge existing installations deliberately rather than overwriting a curated library.
 
 Example requests:
 
@@ -41,7 +41,7 @@ Example requests:
 - `/atelier refine the spacing in this component`
 - `/atelier ingest this`
 
-This repository contains the public framework and selected reusable resources. Your local catalogue can extend it with personal captures, private preferences and separately acquired third-party packs. Optional skills named in role documents are discovery suggestions, not bundled dependencies.
+This repository contains the framework, 336 imported skills, six adapted specialists, a ThreeUI package reference and reusable tracking features. Your local catalogue can extend it with personal captures and private preferences. Inclusion records availability, not endorsement or exhaustive security review; select only the resources relevant to the task.
 
 ## Validation
 
@@ -55,4 +55,4 @@ python3 skills/atelier/scripts/library.py validate
 
 ## Attribution and rights
 
-Source provenance and implementation limitations live with the relevant library items. No broad reuse licence is granted by this repository. Third-party resources retain their own terms; personal captures and externally acquired packs are not redistributed here.
+Source provenance and implementation limitations live with the relevant library items. Original framework material has no broad reuse licence declared. Imported resources retain their own licences and attribution; see the [source registry](library/sources/registry.json). Personal captures remain local.

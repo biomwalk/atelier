@@ -15,4 +15,4 @@ Deliver a direction that Builder can implement. Consult Experience Designer when
 
 ## Optional library material
 
-Named specialist packs outside this repository are optional. Check the catalogue and installed files before loading them. When absent, use this role and the shared contract directly; do not invent a successful external skill read or require installing a pack to finish a routine task. The public core excludes imported packs and personal references.
+Named specialist packs outside this repository are optional. Check the catalogue and installed files before loading them. When absent, use this role and the shared contract directly; do not invent a successful external skill read or require installing a pack to finish a routine task. The repository catalogue includes imported library material with provenance and review status; personal references remain separate.

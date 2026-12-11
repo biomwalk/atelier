@@ -1,0 +1,4565 @@
+{
+  "date": "2026-12-11",
+  "imported": [
+    {
+      "id": "frontend-design",
+      "collection": "specialists",
+      "category": "design-systems",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/anthropics/skills",
+      "destination": "library/specialists/design-systems/frontend-design",
+      "revision": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "sha256": "6c067a57904675c02e489de66132973744656962fe67ef39a137ebbabf952ba6",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "design-taste-frontend",
+      "collection": "specialists",
+      "category": "design-systems",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/Leonxlnx/taste-skill",
+      "destination": "library/specialists/design-systems/design-taste-frontend",
+      "revision": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+      "sha256": "f41a1180abd3503d6b9357184e1b0d715ff2c9178ab6be76eca1818f3e7df553",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "impeccable",
+      "collection": "specialists",
+      "category": "design-systems",
+      "roles": [
+        "art-director",
+        "builder",
+        "critic",
+        "auditor",
+        "system-steward"
+      ],
+      "source": "https://github.com/pbakaus/impeccable",
+      "destination": "library/specialists/design-systems/impeccable",
+      "revision": "bc91dceb9443dfa14e8c2f4b1e50cfeb30a8d382",
+      "sha256": "f94944a09a79e31b401cec1b698dabfb284c4aa26aedbbc3582a2620204d28ca",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "ui-ux-pro-max",
+      "collection": "specialists",
+      "category": "design-systems",
+      "roles": [
+        "art-director",
+        "builder",
+        "critic",
+        "auditor",
+        "system-steward"
+      ],
+      "source": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "destination": "library/specialists/design-systems/ui-ux-pro-max",
+      "revision": "95b29e8302d486bb41278b3e0d3602637d7e059a",
+      "sha256": "92b3c69591ccadedba2568735a3450668ef032ab32647c3b87a76ec1af2e6e69",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "gsap-core",
+      "collection": "foundations",
+      "category": "gsap",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/greensock/gsap-skills",
+      "destination": "library/foundations/gsap/gsap-core",
+      "revision": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "sha256": "935ef635c56cfbb40c1804d56fc32b41e4c55fc94bd886cbfb81e9424c8b7889",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "gsap-frameworks",
+      "collection": "foundations",
+      "category": "gsap",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/greensock/gsap-skills",
+      "destination": "library/foundations/gsap/gsap-frameworks",
+      "revision": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "sha256": "76c4951b438a685db4745310be045eec10beecca8b32f96d1bacbced4636b7d9",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "gsap-performance",
+      "collection": "foundations",
+      "category": "gsap",
+      "roles": [
+        "builder",
+        "auditor"
+      ],
+      "source": "https://github.com/greensock/gsap-skills",
+      "destination": "library/foundations/gsap/gsap-performance",
+      "revision": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "sha256": "277e21022e5158605b098972dc2e99e430c102b5fec67acc7ce8894660e5e71f",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "gsap-plugins",
+      "collection": "foundations",
+      "category": "gsap",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/greensock/gsap-skills",
+      "destination": "library/foundations/gsap/gsap-plugins",
+      "revision": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "sha256": "7ce42402f50e359a5a4da5b36ec8dd01570dc2ae3aca83a140db7e10d7edb7f4",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "gsap-react",
+      "collection": "foundations",
+      "category": "gsap",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/greensock/gsap-skills",
+      "destination": "library/foundations/gsap/gsap-react",
+      "revision": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "sha256": "b910cdce05f67e092726f42b8857a8fb7c86586085ebfd7297bc545c2e802f61",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "gsap-scrolltrigger",
+      "collection": "foundations",
+      "category": "gsap",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/greensock/gsap-skills",
+      "destination": "library/foundations/gsap/gsap-scrolltrigger",
+      "revision": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "sha256": "69e3b7aeb395cfb332ea067a83d0792c8781758f651b7d7de49b0c1fcb84ed5f",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "gsap-timeline",
+      "collection": "foundations",
+      "category": "gsap",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/greensock/gsap-skills",
+      "destination": "library/foundations/gsap/gsap-timeline",
+      "revision": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "sha256": "8b7954d080e697638d10c7687f5f9e010d888434c9bbbc838c2c94b2840b7bfe",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "gsap-utils",
+      "collection": "foundations",
+      "category": "gsap",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/greensock/gsap-skills",
+      "destination": "library/foundations/gsap/gsap-utils",
+      "revision": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "sha256": "852f1288ae9e23c195571c51ebead4576898d082d1d78ef129121ccae3227d1f",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "animate",
+      "collection": "specialists",
+      "category": "motion",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/emilkowalski/skills",
+      "destination": "library/specialists/motion/animate",
+      "revision": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "sha256": "5a498daa25abba7c5ae71729dd92bb5252a9b06ccdf6ac86fb7bad9ec10c2bf0",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "animate-expo",
+      "collection": "specialists",
+      "category": "native",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/emilkowalski/skills",
+      "destination": "library/specialists/native/animate-expo",
+      "revision": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "sha256": "b53e3482e56d25dcb8d11eb703f9244b83b0c39ae05644559e93448b6febc66f",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "animation-performance",
+      "collection": "specialists",
+      "category": "motion",
+      "roles": [
+        "builder",
+        "auditor"
+      ],
+      "source": "https://github.com/emilkowalski/skills",
+      "destination": "library/specialists/motion/animation-performance",
+      "revision": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "sha256": "66e9e25d179383fa8c9adc5875f7d9bf88db407cf8e44faa8941cfffbad92c16",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "animation-vocabulary",
+      "collection": "specialists",
+      "category": "motion",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/emilkowalski/skills",
+      "destination": "library/specialists/motion/animation-vocabulary",
+      "revision": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "sha256": "b2a446b37f4ce7fe96200c6e6696b0e271b4ba1552affe44f6c71677ddf4c64b",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "apple-design",
+      "collection": "specialists",
+      "category": "native",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/emilkowalski/skills",
+      "destination": "library/specialists/native/apple-design",
+      "revision": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "sha256": "3afddc49be35b2bb3421aacd64d3b8ad188cf8a49210099a5c02659e43780b15",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "ask-emil",
+      "collection": "specialists",
+      "category": "design-engineering",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/emilkowalski/skills",
+      "destination": "library/specialists/design-engineering/ask-emil",
+      "revision": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "sha256": "ccea1f7510a48f2517dc6f25ad754ba1a946ca7ab07141461e3790ddc0dfd928",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "ask-sonner",
+      "collection": "specialists",
+      "category": "design-engineering",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/emilkowalski/skills",
+      "destination": "library/specialists/design-engineering/ask-sonner",
+      "revision": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "sha256": "d71bdd0d0fca201d23b84a90a49c84b93e0f6eef368f93b4ba9b90991e20d98e",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "break-ui",
+      "collection": "specialists",
+      "category": "verification",
+      "roles": [
+        "auditor",
+        "builder"
+      ],
+      "source": "https://github.com/emilkowalski/skills",
+      "destination": "library/specialists/verification/break-ui",
+      "revision": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "sha256": "d231160dc4489345c2e54bf799a522b60adc72274b76918da502155b23fbcc71",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "choreograph",
+      "collection": "specialists",
+      "category": "motion",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/emilkowalski/skills",
+      "destination": "library/specialists/motion/choreograph",
+      "revision": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "sha256": "0ef9c851dce89eea6b7e04c38cad523a4f1082addbf8e8419d3c3561a38ce405",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "emil-design-eng",
+      "collection": "specialists",
+      "category": "design-engineering",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/emilkowalski/skills",
+      "destination": "library/specialists/design-engineering/emil-design-eng",
+      "revision": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "sha256": "ec51d735985351e8aac11b7a2349cdc09c00d5d34011eea8c7bbc3bd361fb979",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "find-animation-opportunities",
+      "collection": "specialists",
+      "category": "motion",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/emilkowalski/skills",
+      "destination": "library/specialists/motion/find-animation-opportunities",
+      "revision": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "sha256": "0790d1a949c2cfdf5032b803003aa12e96518263399c30851013aeabe0ebaa23",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "fix-layout-shift",
+      "collection": "specialists",
+      "category": "verification",
+      "roles": [
+        "builder",
+        "auditor"
+      ],
+      "source": "https://github.com/emilkowalski/skills",
+      "destination": "library/specialists/verification/fix-layout-shift",
+      "revision": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "sha256": "ee08656c5b3d4d5b998143e03f6e6603909cdf38a71318e510c6678fa89d262e",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "gestures",
+      "collection": "specialists",
+      "category": "motion",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/emilkowalski/skills",
+      "destination": "library/specialists/motion/gestures",
+      "revision": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "sha256": "2fc9ccc1cf4aea83c4e722877789b84cb277192d07e45b9d8709d92ea51b029d",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "improve-animations",
+      "collection": "specialists",
+      "category": "motion",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/emilkowalski/skills",
+      "destination": "library/specialists/motion/improve-animations",
+      "revision": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "sha256": "0c785a5a197e4741ac51fa451026d757aa7ec2e077c5fba82afc46aa44f1146c",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "interrupt-ui",
+      "collection": "specialists",
+      "category": "motion",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/emilkowalski/skills",
+      "destination": "library/specialists/motion/interrupt-ui",
+      "revision": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "sha256": "bb23b342921259d722346a9b8c5aabd67658da5bd066f4e47d91dcff45526735",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "learn-taste",
+      "collection": "specialists",
+      "category": "design-engineering",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/emilkowalski/skills",
+      "destination": "library/specialists/design-engineering/learn-taste",
+      "revision": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "sha256": "051da89173953498d664d28a123d8920daff39f9a7c8cb014d83f30287ea063f",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "mobile-native",
+      "collection": "specialists",
+      "category": "native",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/emilkowalski/skills",
+      "destination": "library/specialists/native/mobile-native",
+      "revision": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "sha256": "61b66e12f722d981d2eeca1a78141912b00dfad420acb3cda07416e0413a4208",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "pick-ui-library",
+      "collection": "specialists",
+      "category": "design-engineering",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/emilkowalski/skills",
+      "destination": "library/specialists/design-engineering/pick-ui-library",
+      "revision": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "sha256": "6fd53361b0f7b65383e50375df58bc30d2617843f4f178af10125c34eae6dce4",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "emil-prototype",
+      "collection": "specialists",
+      "category": "prototyping",
+      "roles": [
+        "builder",
+        "art-director",
+        "experience-designer"
+      ],
+      "source": "https://github.com/emilkowalski/skills",
+      "destination": "library/specialists/prototyping/emil-prototype",
+      "revision": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "sha256": "363da517f4fa745af46577a4adfce8efe68a116e6f058a1423628d8ba0b15ebb",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "remove-animations",
+      "collection": "specialists",
+      "category": "motion",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/emilkowalski/skills",
+      "destination": "library/specialists/motion/remove-animations",
+      "revision": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "sha256": "6b7b4fc850cb3dadf8025f00cf5a56cf6975051af7fe4d4748fef750e2caa4c7",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "review-animations",
+      "collection": "specialists",
+      "category": "motion",
+      "roles": [
+        "critic",
+        "builder"
+      ],
+      "source": "https://github.com/emilkowalski/skills",
+      "destination": "library/specialists/motion/review-animations",
+      "revision": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "sha256": "73ddef351a8070635f58c90417e175601193db189717e0bd661a3bc9f548fb6c",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "write-swift",
+      "collection": "specialists",
+      "category": "native",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/emilkowalski/skills",
+      "destination": "library/specialists/native/write-swift",
+      "revision": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "sha256": "beb2f1031b82ed69310860bb9453a65bd0c1c21ede850c7c7870681fb38d88d4",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "threejs-animation",
+      "collection": "foundations",
+      "category": "threejs",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/cloudai-x/threejs-skills",
+      "destination": "library/foundations/threejs/threejs-animation",
+      "revision": "0e181866f095b5f06d005133876e926515390d95",
+      "sha256": "c2c96351b0108763d2dbfcd365971a1a1099e3f9f109754430b812816a3f362e",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "threejs-asset-pipeline",
+      "collection": "foundations",
+      "category": "threejs",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/cloudai-x/threejs-skills",
+      "destination": "library/foundations/threejs/threejs-asset-pipeline",
+      "revision": "0e181866f095b5f06d005133876e926515390d95",
+      "sha256": "89cc21ac7297c0732aac6feb8f0c614cc109ee0851467d163ef1743c1825caad",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "threejs-fundamentals",
+      "collection": "foundations",
+      "category": "threejs",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/cloudai-x/threejs-skills",
+      "destination": "library/foundations/threejs/threejs-fundamentals",
+      "revision": "0e181866f095b5f06d005133876e926515390d95",
+      "sha256": "225e2267dcdd0184296b2891ff73761c1b5087197ab3b3ecd6fd24e968a8de00",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "threejs-geometry",
+      "collection": "foundations",
+      "category": "threejs",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/cloudai-x/threejs-skills",
+      "destination": "library/foundations/threejs/threejs-geometry",
+      "revision": "0e181866f095b5f06d005133876e926515390d95",
+      "sha256": "68a6a4f6e783d4312195ac68bc9d1300a166b2828f7ab85d318ff274a5119537",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "threejs-interaction",
+      "collection": "foundations",
+      "category": "threejs",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/cloudai-x/threejs-skills",
+      "destination": "library/foundations/threejs/threejs-interaction",
+      "revision": "0e181866f095b5f06d005133876e926515390d95",
+      "sha256": "d93083e2e1d48eca4b6a90a35937fe701f4a6f435ffe64a86aaa057168399565",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "threejs-lighting",
+      "collection": "foundations",
+      "category": "threejs",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/cloudai-x/threejs-skills",
+      "destination": "library/foundations/threejs/threejs-lighting",
+      "revision": "0e181866f095b5f06d005133876e926515390d95",
+      "sha256": "aac308bd62d9d93111dd041dfba1923b7041ad78bcabb41ed798c857706decc6",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "threejs-loaders",
+      "collection": "foundations",
+      "category": "threejs",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/cloudai-x/threejs-skills",
+      "destination": "library/foundations/threejs/threejs-loaders",
+      "revision": "0e181866f095b5f06d005133876e926515390d95",
+      "sha256": "a4770b11072264a6dcf954752b717bb6ed780a802c54ccfea64e95a7324058ae",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "threejs-materials",
+      "collection": "foundations",
+      "category": "threejs",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/cloudai-x/threejs-skills",
+      "destination": "library/foundations/threejs/threejs-materials",
+      "revision": "0e181866f095b5f06d005133876e926515390d95",
+      "sha256": "d55102a56afa1afa4b796ae7bb1760b3f555566288919ab6a2d649b04d99bf76",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "threejs-performance",
+      "collection": "foundations",
+      "category": "threejs",
+      "roles": [
+        "builder",
+        "auditor"
+      ],
+      "source": "https://github.com/cloudai-x/threejs-skills",
+      "destination": "library/foundations/threejs/threejs-performance",
+      "revision": "0e181866f095b5f06d005133876e926515390d95",
+      "sha256": "5b26c88b3f61f17ef2d010a19d03ac28bb5c1bd2d443431982f1834e591d2b0a",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "threejs-postprocessing",
+      "collection": "foundations",
+      "category": "threejs",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/cloudai-x/threejs-skills",
+      "destination": "library/foundations/threejs/threejs-postprocessing",
+      "revision": "0e181866f095b5f06d005133876e926515390d95",
+      "sha256": "2c42ea8617bcb6f88c86351a20c8b9adf1d61101024e1ce000946c643470db1a",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "threejs-react-three-fiber",
+      "collection": "foundations",
+      "category": "threejs",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/cloudai-x/threejs-skills",
+      "destination": "library/foundations/threejs/threejs-react-three-fiber",
+      "revision": "0e181866f095b5f06d005133876e926515390d95",
+      "sha256": "1bd242b0ce850329eb2d5d4c16284efa8cf4a259611f611a07c5fbaabb5ce38f",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "threejs-shaders",
+      "collection": "foundations",
+      "category": "threejs",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/cloudai-x/threejs-skills",
+      "destination": "library/foundations/threejs/threejs-shaders",
+      "revision": "0e181866f095b5f06d005133876e926515390d95",
+      "sha256": "9a4e7f31b0d7074e2144f8d57b2d80d4686058a2df764c7275364464d6e7b9da",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "threejs-textures",
+      "collection": "foundations",
+      "category": "threejs",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/cloudai-x/threejs-skills",
+      "destination": "library/foundations/threejs/threejs-textures",
+      "revision": "0e181866f095b5f06d005133876e926515390d95",
+      "sha256": "65616ef79949ef4a5f8661a4c68453fa9e0e4b7fc432deff72ae3085873e388a",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "3d-cloth-material",
+      "collection": "recipes",
+      "category": "materials",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/materials/3d-cloth-material",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "973d67f7ce5f9bc2a531864637506cf52799ffa17192986b340b5b1b5a89aa24",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "3d-construction-sequence",
+      "collection": "recipes",
+      "category": "3d-scenes",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/3d-scenes/3d-construction-sequence",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "6e9a8b3d38fc8982785c6838c4a0b9051019dc606fc3d97c56088db53518c623",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "3d-falling-leaves",
+      "collection": "recipes",
+      "category": "3d-scenes",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/3d-scenes/3d-falling-leaves",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "6097da6acdaa635ec6a79bacf81d03c701e45aa43c95a461919b488a0aa7d0c9",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "3d-feature-objects",
+      "collection": "recipes",
+      "category": "3d-scenes",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/3d-scenes/3d-feature-objects",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "48fecff6f0da5be523a8dfae89461691022e9cec56747f35ea7c369331714b9d",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "3d-floorplan-intro",
+      "collection": "recipes",
+      "category": "3d-scenes",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/3d-scenes/3d-floorplan-intro",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "675dd855611f761ad9fb575a532f242e41a2a582b1385fe0725ada0befd29a06",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "3d-four-seasons",
+      "collection": "recipes",
+      "category": "3d-scenes",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/3d-scenes/3d-four-seasons",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "ced5b95cf69e64eee7793c20de35f52020da2a4502bad5d3a7d4b806d5d63f43",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "3d-harbour-water",
+      "collection": "recipes",
+      "category": "lighting-environments",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/lighting-environments/3d-harbour-water",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "3406d33920d80e1c61b027f4b12f400b318632b5ab0ab9cf2f415d72c4290439",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "3d-high-poly-models",
+      "collection": "recipes",
+      "category": "3d-scenes",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/3d-scenes/3d-high-poly-models",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "230f00054cc0930a0ebb87dccf5b2d347ccb0a25e928c5caa2165b1883dc17ba",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "3d-high-resolution-textures",
+      "collection": "recipes",
+      "category": "materials",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/materials/3d-high-resolution-textures",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "f27413865adb1ae852712df4195d4399f2f233f5b0e01a6ddfcc50f560945fb7",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "3d-kasumidera-ultra-realism",
+      "collection": "recipes",
+      "category": "3d-scenes",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/3d-scenes/3d-kasumidera-ultra-realism",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "e74dab8c6f3aa2c16b3ccfed9e039f09eb0f8233f80d04b560c3a971b94b7732",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "3d-metal-material",
+      "collection": "recipes",
+      "category": "materials",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/materials/3d-metal-material",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "95440dd4e32e1e217841929403ef1312052706f4853bf38e9109054a3dfe438b",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "3d-modular-buildings",
+      "collection": "recipes",
+      "category": "3d-scenes",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/3d-scenes/3d-modular-buildings",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "0452e3d81c4e12800f48d95d30c9588ff5b5dbca87be73eb5d3530781fcaa7d1",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "3d-orbit-inspect-demo",
+      "collection": "features",
+      "category": "camera",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/camera/3d-orbit-inspect-demo",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "7635e42ce032a2c14cba15e7eb5abba814b6a5103331b2a7ad0ac4a442c1c26b",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "3d-paper-material",
+      "collection": "recipes",
+      "category": "materials",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/materials/3d-paper-material",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "cc71cc1b2186f76524a1b826e8cc191b083f43ea98715a12d69b6285141ef0ee",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "3d-retina-resolution",
+      "collection": "specialists",
+      "category": "verification",
+      "roles": [
+        "builder",
+        "auditor"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/specialists/verification/3d-retina-resolution",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "e0a95abccdc925a5bc306515af02e4a3cf77f4d5bf3e331168f1430c4a8ad2af",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "3d-sky-background",
+      "collection": "recipes",
+      "category": "lighting-environments",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/lighting-environments/3d-sky-background",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "0ac1c0fee60bfa76054cde132f084440dc33e9415a1c403c7fe78e71e6ca1e02",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "3d-sky-rays",
+      "collection": "recipes",
+      "category": "lighting-environments",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/lighting-environments/3d-sky-rays",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "2a54304671c6d23354e48a118cef53c8a8b6c26593ec7032e1e5bfe2464e4e9a",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "3d-survey-scan",
+      "collection": "recipes",
+      "category": "3d-scenes",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/3d-scenes/3d-survey-scan",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "c5e953533d0ba43fd36a70eb6609e28c52c0cea28ac2bb161f6fc793dcaa79ca",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "3d-ultra-realistic-water",
+      "collection": "recipes",
+      "category": "lighting-environments",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/lighting-environments/3d-ultra-realistic-water",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "e0efb1c9e1d8f0cfb589432d327a34d2e32a6e683b0fedeb8db20e5b3a0a5c2d",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "3d-underwater-god-rays",
+      "collection": "recipes",
+      "category": "lighting-environments",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/lighting-environments/3d-underwater-god-rays",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "4994ba7c0edc312103fb6c37fc224330d23e11eea84117eda9366b3a31693094",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "3d-virtual-tour",
+      "collection": "features",
+      "category": "camera",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/camera/3d-virtual-tour",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "126ec4e2e3da7a576e09ec1767fc7c4870333b625c43d89d78b273d215ca983a",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "3d-wood-lighting-scorecard",
+      "collection": "recipes",
+      "category": "materials",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/materials/3d-wood-lighting-scorecard",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "7a8d38b1ef77e2be1008b616aa12035d15f3883127337350e8dc2d2425d7d2ba",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "3d-wood-material",
+      "collection": "recipes",
+      "category": "materials",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/materials/3d-wood-material",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "ea06824f7784ddcbc19ee99460a4e5ea5eaff0214d39b8e69e2a3736c6857ec4",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "animate-procedural-birds",
+      "collection": "recipes",
+      "category": "3d-scenes",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/3d-scenes/animate-procedural-birds",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "70aa5a1ff445d9701b84701da40db3bcc7689ca656c4080bcc1963f061c63200",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "build-a-cyberpunk-room",
+      "collection": "recipes",
+      "category": "3d-scenes",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/3d-scenes/build-a-cyberpunk-room",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "f3894416a2bf47f8376c1985e767bb95cb3c3d5a9a463bed2e8e905df071f756",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "build-readable-3d-books",
+      "collection": "recipes",
+      "category": "3d-scenes",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/3d-scenes/build-readable-3d-books",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "7b8ab28bd79fb715307d82cace849bfff2a51cc5f43e916fe6971262355a325d",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "control-camera-lenses",
+      "collection": "features",
+      "category": "camera",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/camera/control-camera-lenses",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "f8ff2255070c3d0f1c2d5bf4c13d4d1f1d8d4293d653882e915892c557ba0603",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "endless-riding-parallax",
+      "collection": "recipes",
+      "category": "3d-scenes",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/3d-scenes/endless-riding-parallax",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "fdede6b820b3db6c16a1fae5bc00dcdbed9a7f54053dbf24b11459d5bc536734",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "forest-floor-specimen",
+      "collection": "recipes",
+      "category": "3d-scenes",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/3d-scenes/forest-floor-specimen",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "a1e4ec5ca5a460d45c57a6fc33d70e553de8ece369341d7081af0b4f5c397d48",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "hover-particle-dissolve",
+      "collection": "features",
+      "category": "pointer-effects",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/pointer-effects/hover-particle-dissolve",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "13fee90dd86dad4493749aed1023bc0557689851a486a01698e88e22c56241ed",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "interactive-topography",
+      "collection": "recipes",
+      "category": "3d-scenes",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/3d-scenes/interactive-topography",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "7e52ac0307b04b25f6d1209f9b4851c35973461af1e12d08a30531d65a1abd86",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "light-a-threejs-workspace",
+      "collection": "recipes",
+      "category": "lighting-environments",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/lighting-environments/light-a-threejs-workspace",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "0560d727f5fa4e11ce7e8e09f7bac94413f05273cf15ef99eaa8f8ee56a9e86c",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "light-shallow-focus-groves",
+      "collection": "recipes",
+      "category": "lighting-environments",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/lighting-environments/light-shallow-focus-groves",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "f636396bb87b488440a8fe10ce1ab14b0bd2ffb9b10a81053ab4d77ad0561082",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "model-threejs-control-icons",
+      "collection": "recipes",
+      "category": "3d-scenes",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/3d-scenes/model-threejs-control-icons",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "205e8876c048c5fd147735d0c47203bed7103e36d976190a2f98e08211bba25d",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "perching-butterfly",
+      "collection": "recipes",
+      "category": "3d-scenes",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/3d-scenes/perching-butterfly",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "b9a6a021df28b9ea0558c4a39a6934a23a905e9c64f42efdb9e77d5ad6bbe9e9",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "relight-painted-surfaces",
+      "collection": "recipes",
+      "category": "lighting-environments",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/lighting-environments/relight-painted-surfaces",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "62ec58d2cb62b27d165f7dd0a60f9acd25e9793a2de3854a280fc46bd2f1e71c",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "ride-particles-and-clouds",
+      "collection": "recipes",
+      "category": "3d-scenes",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/3d-scenes/ride-particles-and-clouds",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "b59df540752cf4ba57989ab8ccc267c414d47188b1770a57f6156fbbc7e6c413",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "rig-modular-characters",
+      "collection": "recipes",
+      "category": "3d-scenes",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/3d-scenes/rig-modular-characters",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "ef7534915c33f14e3b0c509a9461d5b72eee3ced8059e30ee308c739bbb06d36",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "scroll-3d-scene-tour",
+      "collection": "features",
+      "category": "camera",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/camera/scroll-3d-scene-tour",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "893b3af69fe4ad40ef5c05aab0cc6de4f0eed81ac158debbfad8787f01e576fd",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "scroll-fisheye-dolly-zoom",
+      "collection": "features",
+      "category": "camera",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/camera/scroll-fisheye-dolly-zoom",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "b2d4c3d4b2e8522a63b9bc5ab7875e9611007634135f8687d047e9d4835ebb74",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "sculpt-wax-seals",
+      "collection": "recipes",
+      "category": "3d-scenes",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/3d-scenes/sculpt-wax-seals",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "ff8540306d736015ada6ea7ceceff3d676b8568730813f69ff58f03d0c54d5da",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "stage-3d-portraits",
+      "collection": "recipes",
+      "category": "3d-scenes",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/3d-scenes/stage-3d-portraits",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "dbebf576907eb617f1a8f7ccd912d5c5e33d29569dab9b7b31724e3cd31b4e92",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "woodland-chapter-cameras",
+      "collection": "features",
+      "category": "camera",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/camera/woodland-chapter-cameras",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "8575a68d84599e90f2f38ac4f1c6e173c9aa41c4f3e4fdb139fb459f4512e757",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "article-prompts-to-skills",
+      "collection": "workflows",
+      "category": "curation",
+      "roles": [
+        "curator"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/curation/article-prompts-to-skills",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "0b19a4c9d755ba4c31760eb82096aad32e071c9fc25d05ed9bfaa569555643c3",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "audit-reference-originality",
+      "collection": "specialists",
+      "category": "critique",
+      "roles": [
+        "critic"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/specialists/critique/audit-reference-originality",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "8d0b027f3a04433031fece0006a126ff67e1e8a78435fd04025324e0d036285a",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "audit-verify-explain-grade-5",
+      "collection": "workflows",
+      "category": "verification",
+      "roles": [
+        "auditor",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/verification/audit-verify-explain-grade-5",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "6e919f53154db1a9fecaa0505a428009599da8c1f2de57035909338aaf9f7b07",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "browser-video-recording",
+      "collection": "workflows",
+      "category": "capture",
+      "roles": [
+        "critic",
+        "auditor",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/capture/browser-video-recording",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "2766dc4efa08b9bd7b3c5b3533a263e67e9ba0609e376fc5eabc70470f9828d6",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "build-daily-inspiration-sites",
+      "collection": "workflows",
+      "category": "curation",
+      "roles": [
+        "curator"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/curation/build-daily-inspiration-sites",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "c5de08bf2b2e8b823d2a91d823dea9827fc17f942f552761deae1200b97e636c",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "codex-gpt-image-2-5-flare",
+      "collection": "workflows",
+      "category": "asset-production",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/asset-production/codex-gpt-image-2-5-flare",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "d178f04a19962fc5fac064c74503034d4eb9f02225a71fbb06f200bc1013cab3",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "daily-ui-inspiration-capture",
+      "collection": "workflows",
+      "category": "curation",
+      "roles": [
+        "curator"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/curation/daily-ui-inspiration-capture",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "1fe9b52e8f1e8fe6e9c4b59abf6b6481b2c8f138b524d7090e0cee1c3ae07087",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "elevenlabs-tts",
+      "collection": "workflows",
+      "category": "asset-production",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/asset-production/elevenlabs-tts",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "9a2b193352893d5943452e125685834a43cacd6882727d9dd5375d0985550c3d",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "generate-reference-inspired-brand-worlds",
+      "collection": "workflows",
+      "category": "asset-production",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/asset-production/generate-reference-inspired-brand-worlds",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "d7aa47b2f099fd7e13bfcd0758d9d2d69c113980ae636fd58c1bc9d98679d018",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "html-to-interaction-prompts",
+      "collection": "workflows",
+      "category": "curation",
+      "roles": [
+        "curator"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/curation/html-to-interaction-prompts",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "87afd4578629436e16a402bb4d49cfd73c6e45d87bc71dba1c8d58c7e580d7c5",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "implement-fog-of-war",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/implement-fog-of-war",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "a9028e50d5009839f5e0f0fb0515c582068e79bb57a5aa82a466fbc846066df9",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "iterate-until-verified",
+      "collection": "workflows",
+      "category": "verification",
+      "roles": [
+        "auditor",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/verification/iterate-until-verified",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "ff9562bc675a1aae918ef8714e842e8b581e7ae6e39d244d31f57e5ad88589e6",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "optimize-web-animations",
+      "collection": "specialists",
+      "category": "motion",
+      "roles": [
+        "builder",
+        "auditor"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/specialists/motion/optimize-web-animations",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "7fdeb5f0366379c9742536c55717b0b6306741e21d62ca77b34fed04dfc63626",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "performance-profiling",
+      "collection": "workflows",
+      "category": "verification",
+      "roles": [
+        "auditor",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/verification/performance-profiling",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "247b70074521ad82ebce8f34b93767412491472fa1d72529f16e0f2915338155",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "publish-project-to-github",
+      "collection": "workflows",
+      "category": "publishing",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/publishing/publish-project-to-github",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "66e12faa86ed8b94baa71dfc721794866cf695a22ff28c2f171f65d4b2dcd234",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "stitched-full-page-capture",
+      "collection": "workflows",
+      "category": "capture",
+      "roles": [
+        "critic",
+        "auditor",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/capture/stitched-full-page-capture",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "e324c12906ae400c1bac0f72b9a47ebaf1722d07aa651d1b20998fe785a0e1ab",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "video-to-superprompt",
+      "collection": "workflows",
+      "category": "curation",
+      "roles": [
+        "curator"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/curation/video-to-superprompt",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "9ef2a058a99fa1e493721d3628b90f3bca6b6e55c33fb0fdb03953972791d898",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "web-technique-to-skill",
+      "collection": "workflows",
+      "category": "curation",
+      "roles": [
+        "curator"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/curation/web-technique-to-skill",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "9a3e4977e6c23aad888756b753f2cb2e04538cfaa65bb526f8c8da7f6373b467",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "write-like-meng-on-x",
+      "collection": "workflows",
+      "category": "publishing",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/publishing/write-like-meng-on-x",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "3566dfd0fa3f558e58e51e48c4aaae73014433174ec65991696261e792698ff2",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "x-bookmark-quote-posts",
+      "collection": "workflows",
+      "category": "publishing",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/publishing/x-bookmark-quote-posts",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "02901487c738c1aa9ec6bc2e9148b843daf22f5d8fe165c08df71636fdf7817c",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "build-elemental-spells",
+      "collection": "recipes",
+      "category": "game-combat",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-combat/build-elemental-spells",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "63486761fafc91745675a2b2df72b42cc5c9cdb3f6b367d91420f66b8413c683",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "fire-smoke-skill-vfx",
+      "collection": "recipes",
+      "category": "game-combat",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-combat/fire-smoke-skill-vfx",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "6a52a96db1a4016570f323f734a0ba3de24dcf1c4fc049ea6b5cac6718027e52",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "game-dev-combat-animation",
+      "collection": "recipes",
+      "category": "game-combat",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-combat/game-dev-combat-animation",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "50d2303a63b1ebe28eee2129d091a213f84e45d00570e724a3b0ef0b463a6241",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "game-dev-combat-skill-polish",
+      "collection": "recipes",
+      "category": "game-combat",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-combat/game-dev-combat-skill-polish",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "09cad6cdda4a0d5c20a8c20fbc3091b952c824947df5f6439f8b78a6f5b8e276",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "ice-frost-skill-vfx",
+      "collection": "recipes",
+      "category": "game-combat",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-combat/ice-frost-skill-vfx",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "549149c30ff585a97cb3bc3755e1fe01fe6ee24df16888e912b4af6348bc0764",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "lightning-energy-skill-vfx",
+      "collection": "recipes",
+      "category": "game-combat",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-combat/lightning-energy-skill-vfx",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "74cb9d71346bf54217a00a99b4c301c1e1e872e421011b79434f8e6770443d4d",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "water-crystal-skill-vfx",
+      "collection": "recipes",
+      "category": "game-combat",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-combat/water-crystal-skill-vfx",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "c3c35ea851cedad56eae0c58c7f787b9149fb136230759b189d46ad70a271695",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "animate-3d-construction",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/animate-3d-construction",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "e247b10639c2a437d13c7b577b0037476d928bbf4a5e0ce8c63754af55341257",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "author-game-foley",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/author-game-foley",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "c46da2988e62cd05e7db6d064bf0103ee9401bbb9785da3900ab609610e31a8f",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "author-game-levels",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/author-game-levels",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "73e428acd63f6ddf8e9bde59ffee3cf74db267970d326f9f79ea9774aaf944cb",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "build-3d-character-selector",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/build-3d-character-selector",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "e47829e3419bf931ec569870dcc5d23cf0b78c2044765b6e67628bff94d1b2cf",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "build-custom-car-garages",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/build-custom-car-garages",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "5d3453f7bcd30d33ca864afe0e7d046885fa201156f5b12803eba12d5e937c43",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "build-first-person-spellblade",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/build-first-person-spellblade",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "58d96eeb71a25d33200d103f39466e9957ab7e0c7cd24a39022800ed9e55fa02",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "build-game-audio-feedback",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/build-game-audio-feedback",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "5823c1e48d8305d4ab0f98fcff270e153cb26d43832b0b297982638dbebeb93b",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "build-game-camera-controls",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/build-game-camera-controls",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "dab9492189b6d1ba235187f629423768336ba483c0d309e7fadcb8d6fca3e8cd",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "build-game-changelog",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/build-game-changelog",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "8f06fb97016d449e433f9baa8e4bb832be5dfefd2b53a7e09fc7c34c2bf835be",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "build-game-cooking",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/build-game-cooking",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "af22aa36a46dd200d97084f9cb0d1696d3b14e1fb4af99e4d827f688a50ab807",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "build-game-farming",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/build-game-farming",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "a13c2869f871a599db7305e7e8ca1e952f17e7df6991545b6d311ffd6957a2d5",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "build-game-fishing",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/build-game-fishing",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "b03a19d3e950f9e29264312f3e9b8a4ea1dfbfe21bb75e1b813ddb728103a761",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "build-game-inventory",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/build-game-inventory",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "aab39512dd2a5a03c64fbbece7cc0f5d954e8c139fb1de901bbd35d2003fc923",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "build-game-map-editor",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/build-game-map-editor",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "d51a3f3d23b77dd2d66ae5b37a1b77ec0d2e9e8aa076788bfc11186147291cbf",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "build-game-monster-system",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/build-game-monster-system",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "62914fb7346d993dc688605b216d2d29ff5dda3ad9f32832f888b900632db679",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "build-hybrid-game-assets",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/build-hybrid-game-assets",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "0f5105813ca8e55a78a96ee0d9deab54ac167e600deb934c5c7447915dc640bb",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "build-isometric-arpg",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/build-isometric-arpg",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "cc7fc375f27ac4a38ae768bec98d176349fe0c50f96abbc548e82633fdb88605",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "build-japanese-driving-towns",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/build-japanese-driving-towns",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "10f232604eb13d17e37574b6c438f59c6395bc6ce0bd606e57412fd2c9890024",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "build-lens-raindrops",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/build-lens-raindrops",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "9e06ca716b8920ba776cc71e046f36e3497e34370d3768441536949833caa537",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "build-mobile-threejs-games",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/build-mobile-threejs-games",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "fa3cad97ab61e5e4d03a4ec586f69bb51bdca0cfe56d292df9679583e841ae4c",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "build-point-cloud-scan",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/build-point-cloud-scan",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "b8b28b4c2f3fb794b51e6892a0bb9d375f54ce34ac06bf24cee20eb7268edb4a",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "build-retrofuturistic-3d-worlds",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/build-retrofuturistic-3d-worlds",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "a95a0c9844906e7fa81147a48e0a93d741c2c44e1e3dabb24d1cb38267513b5c",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "build-rigged-game-assets",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/build-rigged-game-assets",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "44c606d9ec847b2bf6b6bc406f4dded0d4d8138d7481aac1c1d269f77b10c5fa",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "build-threejs-enemy-systems",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/build-threejs-enemy-systems",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "a1ade85173daee11029c5804cbe47975fbda1ef04c6152b5b3506830f07b191f",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "build-ultra-realistic-game-interiors",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/build-ultra-realistic-game-interiors",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "98ca459efac32301a676e76a0f910dbaf5b3f37e63800a7ebd69377c79615060",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "build-vesperfall-review-assets",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/build-vesperfall-review-assets",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "ef1bb21bc0c52e76471218648f35f454366fc1064bec7139d28f42e8207add4f",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "build-wayfinder-hud",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/build-wayfinder-hud",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "58d85415d0482f72148ead24d0be624dc9150eb1b7874d8529157ef4677a1229",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "character-turnaround-sheet",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/character-turnaround-sheet",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "80704561f7878b5e453cedd47ec4edbf6f309918135ff140215879d87c614fb1",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "create-game-vfx",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/create-game-vfx",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "70fa0c0a87164d3e5688e737f23f83e1022eed1aaf3aac1565700fbfdde0c5ba",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "design-action-combat",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/design-action-combat",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "86f3a08e10d6313592a6ada36defaccc757cffe097e6b20a9a706fa2db8d896e",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "design-an-environmental-mystery",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/design-an-environmental-mystery",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "5e76cfc60fd09a5d07c8655af7cc28f9adeb96540a49d37866ea7d434e428e7b",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "design-game-encounters",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/design-game-encounters",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "470da3dc85ee2f13642369ce278eae1c0af3ca8cc9a8594cd92c8ff954deb78a",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "design-glass-game-hud",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/design-glass-game-hud",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "509c74da52b33a70809981dc9536bfc7482d381dde06d42a955eb236b79e6efc",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "game-dev-character-model",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/game-dev-character-model",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "4f9ff6be66435322035c2248bb5f714f55678f439981c4930953977abd0d2cfd",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "image-to-3d-character",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/image-to-3d-character",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "f96d86f146a45b92eb93e292cdeb391a5336a5d90264c6efab0bbfeef1b49bd5",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "image-to-rigged-character",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/image-to-rigged-character",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "2620629f6492e7992b8b75b78e761600f366e9a09e30deb9e7c120f7c2364884",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "model-procedural-3d-cars",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/model-procedural-3d-cars",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "138e9f54995b9f05f892ac3b6fc266465cd0fc60b4e68015cd59702f2eea8818",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "optimize-threejs-games",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/optimize-threejs-games",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "f65c605dbc2d125f09d875dcdebc6c530e85c43f957c12a93d7e4fa7478e2c4e",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "ship-web-games",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/ship-web-games",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "33c1cfb05eb265f830780c2ec6b7823b6a2a7dbe2148cd7892919dcc1bbd1791",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "site-3d-game-structures",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/site-3d-game-structures",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "10921bfce0a90c6774b7f907cd4c36ce814d1a8252966cc0430d4bb90fed35ce",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "test-playable-web-games",
+      "collection": "workflows",
+      "category": "verification",
+      "roles": [
+        "auditor",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/verification/test-playable-web-games",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "e1949f7907c9cd32788703e018113e6f30befde27080661ba9bba45763ee46e9",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "texture-3d-game-landscapes",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/texture-3d-game-landscapes",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "814681372010c0dbc8c8d65f7568ee9d9ee584cfeb2712a53eaef4ceaf8302f1",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "tune-enemy-ai",
+      "collection": "recipes",
+      "category": "game-development",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/game-development/tune-enemy-ai",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "69764a62bb8cb5bb15d54525d8efe49dc72238bfdc5b2446d655fe1f244cb169",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "illustration-bold-pop",
+      "collection": "recipes",
+      "category": "illustration",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/illustration/illustration-bold-pop",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "234b1ad97ac07a39ac7d49dd354de523857aa3343adc8c6fa3b5c47e81ce09f0",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "illustration-flat",
+      "collection": "recipes",
+      "category": "illustration",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/illustration/illustration-flat",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "440b04f2ccd4c2eeabf8392cde6556b711bdb47020f0811e72f5dd9a4a0d40f9",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "illustration-flat-with-black",
+      "collection": "recipes",
+      "category": "illustration",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/illustration/illustration-flat-with-black",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "8d3ffa870fb5541482594dbec82eb1f79791a6409e6ac9a8acfd103f2546f2d4",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "illustration-framed-panel",
+      "collection": "recipes",
+      "category": "illustration",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/illustration/illustration-framed-panel",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "dc518d723d0a65a0b148aa99ce44f2af6f57d479f53f0fc5c7df6bdb7903d805",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "illustration-grainy-gouache",
+      "collection": "recipes",
+      "category": "illustration",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/illustration/illustration-grainy-gouache",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "f097b9527a63113cc453a1fa25df7c835fea6fa45e8872a13d03bcc7873b6e7d",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "illustration-halftone-line",
+      "collection": "recipes",
+      "category": "illustration",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/illustration/illustration-halftone-line",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "34bbabf5943487a5e9f234bbf8e1d86faec1d1edcdb3336d3c1f90a261d585ce",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "illustration-ink-sketch",
+      "collection": "recipes",
+      "category": "illustration",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/illustration/illustration-ink-sketch",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "24c9d4610de0eba03cda3c2d925d81948b98f4160f27970c6073e0d154f5c5ae",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "illustration-isometric-mono",
+      "collection": "recipes",
+      "category": "illustration",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/illustration/illustration-isometric-mono",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "a482d401763d435b704a89850aa931545cb9198afa602b47356ef8d8238a00f9",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "illustration-isometric-v2",
+      "collection": "recipes",
+      "category": "illustration",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/illustration/illustration-isometric-v2",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "8b09673cc9a2d43d09f7dd2f0a31f12898a8d4d7060902b929fb308bdf6e3fed",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "illustration-line-interior",
+      "collection": "recipes",
+      "category": "illustration",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/illustration/illustration-line-interior",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "52eaf6b284b5d892c8ed3c0e566c2fd42b4dfacf8d65b18a8622a96d5cff7b3f",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "illustration-one-line",
+      "collection": "recipes",
+      "category": "illustration",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/illustration/illustration-one-line",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "b5a2eb74f29fdc7895c8c7d9abaf1f42be3423b33b476657aa2df01ba6dbc39b",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "illustration-outlined-cartoon",
+      "collection": "recipes",
+      "category": "illustration",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/illustration/illustration-outlined-cartoon",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "9a224b82b58af92f0b3e839367683505b1ebd388a24ed646b7e47c44a8a34bc3",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "illustration-teal-spot",
+      "collection": "recipes",
+      "category": "illustration",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/illustration/illustration-teal-spot",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "2169c4dec31097ce58ebd2f43d3a513bfb74f19ff1fead0c0eea0301a4ff9e91",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "illustration-two-colour-brush",
+      "collection": "recipes",
+      "category": "illustration",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/illustration/illustration-two-colour-brush",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "a37bd170c8944a30dfb1e70bc17b37d340e6e489dc3fca9d8272aba157e03c17",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "illustration-vintage-emblem",
+      "collection": "recipes",
+      "category": "illustration",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/illustration/illustration-vintage-emblem",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "dd9f1cffa003252072d472ca3bd5369f18ffc93a59a987f2008ff4a2a50d5094",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "3d-realism-with-dream-loop",
+      "collection": "recipes",
+      "category": "native-apps",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/native-apps/3d-realism-with-dream-loop",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "79f6eed1b127df02c3b2a54400eac02ebb9e3504bb09f1d3ef3e4d90d0b3de8b",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "build-mac-app-with-threejs",
+      "collection": "recipes",
+      "category": "native-apps",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/native-apps/build-mac-app-with-threejs",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "212aadb3ae6965b9ebdb3c689c4d3d911a556b5c6c43797c3d838b64631cc556",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "reverse-engineer-devices-and-apps",
+      "collection": "recipes",
+      "category": "native-apps",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/native-apps/reverse-engineer-devices-and-apps",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "a9a92d027011f574b1e861a9b14d5a6f6dcbdd3b2b4ac772629190ac0590d163",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "aura-asset-images",
+      "collection": "workflows",
+      "category": "asset-production",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/asset-production/aura-asset-images",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "9d1bef541655570c8e680cceffc6cd392bd50522ec92702b333d7f162ad07b7a",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "create-ai-avatar",
+      "collection": "workflows",
+      "category": "asset-production",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/asset-production/create-ai-avatar",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "d589ee62a5fcd2d811dd6e9e5f80355ea09fa73e94b7a91b60d470e1bc684626",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "digital-twin",
+      "collection": "workflows",
+      "category": "media-production",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/media-production/digital-twin",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "0cdfb961ade0188dba10b49f2385ca7f62cad66d15a8dc69ab1abf8da9360326",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "html-explainer-video",
+      "collection": "workflows",
+      "category": "media-production",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/media-production/html-explainer-video",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "df0736f373aa513aa5c75059faffb76bd0b2c86d0e06c1409c8c0dca120dfb36",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "html-reel",
+      "collection": "workflows",
+      "category": "media-production",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/media-production/html-reel",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "e5d203bef5003714da688068c04d25e8be7c735d97cea3b148d87d4a388c373f",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "unsplash-asset-images",
+      "collection": "workflows",
+      "category": "asset-production",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/asset-production/unsplash-asset-images",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "ad2a34864d2ca079d9c22ac8630c9fda51a85031ad8afe30ba5aae0a2e8fc136",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "url-to-motion-design",
+      "collection": "workflows",
+      "category": "media-production",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/media-production/url-to-motion-design",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "930ba42dc1d3217fc6ea603df6173e53b6f7f4e5c6acd0a3f997ba047f999dff",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "animate-chrome-wordmarks",
+      "collection": "recipes",
+      "category": "procedural-film",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/procedural-film/animate-chrome-wordmarks",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "87661729d6aeaa87bb910455eff4bfcd46e3263d41f6db08b9b4a34dc6a458a1",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "animate-human-and-robot-hands",
+      "collection": "recipes",
+      "category": "procedural-film",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/procedural-film/animate-human-and-robot-hands",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "8b48c1610506ab03e515b0e36814a7ad6710826e0d0173db3865831748b31df1",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "block-first-person-camera-motion",
+      "collection": "recipes",
+      "category": "procedural-film",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/procedural-film/block-first-person-camera-motion",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "16b84c2000e5cb80902f1078c52802d498da13ed33bc444cbaa586254671172d",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "design-motion-for-shot-transitions",
+      "collection": "recipes",
+      "category": "procedural-film",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/procedural-film/design-motion-for-shot-transitions",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "a2e9e8dd7f53ac34b17235e9b0dbf701a42294207d33086d19b52f17968a9465",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "design-spatial-ar-readouts",
+      "collection": "recipes",
+      "category": "procedural-film",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/procedural-film/design-spatial-ar-readouts",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "dbd09667bed368088bf1c69057012d385c25cf076990c5ed3bf9ce58c4cb4310",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "direct-procedural-short-films",
+      "collection": "recipes",
+      "category": "procedural-film",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/procedural-film/direct-procedural-short-films",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "f16a81025c485a049d37314ec48e403643e46e02aca1e87d5a0ec7445a7931d8",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "light-photorealistic-threejs-sets",
+      "collection": "recipes",
+      "category": "procedural-film",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/procedural-film/light-photorealistic-threejs-sets",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "c494b22e4d54b7a078020beb8368b731ee0edcfdaf5560009054e4aff3b0e8dd",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "project-surface-dot-grids",
+      "collection": "recipes",
+      "category": "procedural-film",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/procedural-film/project-surface-dot-grids",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "0e79c191a4e87d0303a6d23f0cb3151cff491d681cde9b9e624575bdef63ae9f",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "render-eyewear-and-lens-distortion",
+      "collection": "recipes",
+      "category": "procedural-film",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/procedural-film/render-eyewear-and-lens-distortion",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "5e2cf85422b6bacfc7e2202bcb76031394d987f8ee850e36e65fbe6f8336385d",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "audit-ai-design-slop",
+      "collection": "specialists",
+      "category": "critique",
+      "roles": [
+        "critic"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/specialists/critique/audit-ai-design-slop",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "d7a87f68993a046b63e46d31d9685026b25d058b52fc97ed06123f763af7a1af",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "black-liquid-glass",
+      "collection": "features",
+      "category": "visual-effects",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/visual-effects/black-liquid-glass",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "3506ae2ae4add2abab850189a1dbdd4e3f4c12942e3b027e294d1421359f6296",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "design-first-ui-prompting",
+      "collection": "specialists",
+      "category": "design-engineering",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/specialists/design-engineering/design-first-ui-prompting",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "e9dc46494759ee224433f3c49911380aba45b9197c6d57538dad3c9b9ea9844f",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "moss-glass-controls",
+      "collection": "features",
+      "category": "visual-effects",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/visual-effects/moss-glass-controls",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "182e27f46d0dee8b029b05e931d68886a54f826576fbfe46d6755f72f2b1a333",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "no-ai-design-slop",
+      "collection": "specialists",
+      "category": "critique",
+      "roles": [
+        "critic"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/specialists/critique/no-ai-design-slop",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "27e8942fdb52da980376773fe07f1b2b2e4643923b59bec5d5d66553588c0df1",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "refract-liquid-glass",
+      "collection": "features",
+      "category": "visual-effects",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/visual-effects/refract-liquid-glass",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "3023428eac31e6d8f9b7dd94c01a7ae115b0e359a05cad5957e938e7c4974110",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "segmented-field-menu",
+      "collection": "features",
+      "category": "visual-effects",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/visual-effects/segmented-field-menu",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "bb24dd20e58f366b889977989a4df6b85b4834db936ef70c0472d39a24f8c2bc",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "shade-glass-button-press",
+      "collection": "features",
+      "category": "visual-effects",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/visual-effects/shade-glass-button-press",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "62c3f68ef494c2ecb57e8f838d2b72b22fc168388032ae5101f83b15409dc692",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "genjutsu-scene",
+      "collection": "workflows",
+      "category": "film-production",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/film-production/genjutsu-scene",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "b70cce9eb0ca3c6d5a69bd1137a30ee2447dad6ea081c9f82a928e5f829a030d",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "landing-page-to-tutorial",
+      "collection": "workflows",
+      "category": "film-production",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/film-production/landing-page-to-tutorial",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "5562fe42977a229e31a03c401ec38984f5501d11f26ddb111cbb4081a7457b43",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "long-video-to-short",
+      "collection": "workflows",
+      "category": "film-production",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/film-production/long-video-to-short",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "a740563fe9df088a42bf4a5d439ee78d1dc411257fb4b106c8bf94b1f5abf86a",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "making-of-film",
+      "collection": "workflows",
+      "category": "film-production",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/film-production/making-of-film",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "6645d6070fed70096572d3932f1a94a56fe5804aee9613f48197f220dbb3b9fd",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "project-to-tutorial-film",
+      "collection": "workflows",
+      "category": "film-production",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/film-production/project-to-tutorial-film",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "7ecba6b625af1da29eee8c2b947e83d15267055e5166c29656a2f01939734c9b",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "room-short-9x16",
+      "collection": "workflows",
+      "category": "film-production",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/film-production/room-short-9x16",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "e16bf4c5a52654f441c39609fcf2cd118c6358c161943b4d0f69e26263aa8a46",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "short-release",
+      "collection": "workflows",
+      "category": "publishing",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/publishing/short-release",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "592f16dbc2c8bb6ab0485d71576b32cd0417d7cb7403ac8b88ae41dbc80cb43b",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "short-twin-camera",
+      "collection": "workflows",
+      "category": "film-production",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/film-production/short-twin-camera",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "f4bc20541b857d6b82da14db856a76496ef0d4053ff302876c4d96d24945f29b",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "sponsored-tutorial-film",
+      "collection": "workflows",
+      "category": "film-production",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/film-production/sponsored-tutorial-film",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "5ae3d7eb37db15ae1677cd6082037176a7ffdf1950babcaa832787def8649175",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "techniques-short",
+      "collection": "workflows",
+      "category": "film-production",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/film-production/techniques-short",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "49ef82f04b746b8eacf56fda4b8fca5dc2258178053ac19375a2c6649f435189",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "tiktok-post",
+      "collection": "workflows",
+      "category": "publishing",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/publishing/tiktok-post",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "2645a8fb4e7d9fd1d13b411f4de1c3a8eaba14fc641b55591de8b648ad4c8ad2",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "weekly-project-roundup",
+      "collection": "workflows",
+      "category": "publishing",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/publishing/weekly-project-roundup",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "203a5dcfb92e1ea4c37ab3ce2b1ee59183b508b18228e4b16d457b78a6bdfc94",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "add-mouse-driven-orbit",
+      "collection": "features",
+      "category": "pointer-effects",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/pointer-effects/add-mouse-driven-orbit",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "e922228d9c2d9b1683f188e50a7bff36dcd60cbdf01725d50e4129dd5237cff8",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "add-shader-cursor-trail",
+      "collection": "features",
+      "category": "pointer-effects",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/pointer-effects/add-shader-cursor-trail",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "dee69d8aa8362858dfbbd3a4b90406ad050a9e492524e028ce86451955778250",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "agency-grid-layout-minimal",
+      "collection": "recipes",
+      "category": "page-layouts",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/page-layouts/agency-grid-layout-minimal",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "2703fe825b235fd79ffeb500f36992880735b12c95c84c31b08a767928e8f473",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "align-diagonal-guides",
+      "collection": "features",
+      "category": "layout-details",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/layout-details/align-diagonal-guides",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "f0e8fb6994d1efbc3c0e73ed76056232d44764d538490966e0e01a4e579aa483",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "ambient-section-particles",
+      "collection": "features",
+      "category": "backgrounds-scenes",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/backgrounds-scenes/ambient-section-particles",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "9b842704e405b5577c65d549404d8a8a91ce181827874a9a2f05e8edc58a3cba",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "animate-ink-landscapes",
+      "collection": "features",
+      "category": "visual-effects",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/visual-effects/animate-ink-landscapes",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "152b1ddf9ca6c813b0c6fd6b475db69a1badc25c40dada506bd6e334f3f3a7ef",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "animation-on-scroll",
+      "collection": "features",
+      "category": "scroll",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/scroll/animation-on-scroll",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "be7a9f6479593b1b651260a5fc53c60ac888d95e82643a95cc224fa317c1c69d",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "animation-systems",
+      "collection": "specialists",
+      "category": "design-engineering",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/specialists/design-engineering/animation-systems",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "0acd69df157b2ddda5dc7571ba04dfa04de2164f3a5fed4142ead9fdbf03ad24",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "atmosphere-background",
+      "collection": "features",
+      "category": "backgrounds-scenes",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/backgrounds-scenes/atmosphere-background",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "ef02388ba2e429cca32e8949c8ce78bbfed06c647b85c8b50c5d04426ae32df1",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "background-grid-webgl",
+      "collection": "features",
+      "category": "backgrounds-scenes",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/backgrounds-scenes/background-grid-webgl",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "dd2e0c17d9f81e84cf61a31a3c5ee2cc541fc3d11895c7819ca185237070b2b8",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "beam-glow-states",
+      "collection": "features",
+      "category": "visual-effects",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/visual-effects/beam-glow-states",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "b9a288bfec10c1a53c393e36f229a30264d01976867197084c2dcf6a249290c3",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "beautiful-shadows",
+      "collection": "features",
+      "category": "visual-effects",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/visual-effects/beautiful-shadows",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "4a75f524e226f757e22f40d8a03ed50fb92635a01291da5410b640682f40e6a0",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "blue-cloudy-clean-modern",
+      "collection": "recipes",
+      "category": "page-layouts",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/page-layouts/blue-cloudy-clean-modern",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "37bdab013acb08b39761e415310297b9f65e5ed45cbd49ccb7d20dd73092d5fb",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "blue-laser-clean-glass-layout",
+      "collection": "recipes",
+      "category": "page-layouts",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/page-layouts/blue-laser-clean-glass-layout",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "010c1ffae847598d2b296fb6fda4cb0ad3c487266ad80354f3d7cb7a0524413f",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "book-serif-index",
+      "collection": "recipes",
+      "category": "page-layouts",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/page-layouts/book-serif-index",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "9570913365319c13c2f389a2c0025e5e03c191e647d9a2f300f6fd189ba4b7df",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "bright-green-tech-system-webgl",
+      "collection": "recipes",
+      "category": "page-layouts",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/page-layouts/bright-green-tech-system-webgl",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "f1d131c0fad642464523f7f587cb8ff5c496ef73a5840eed94dae28f5d26c4e4",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "build-awwwards-quality-sites",
+      "collection": "specialists",
+      "category": "design-engineering",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/specialists/design-engineering/build-awwwards-quality-sites",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "ba1af43ed7ad95f41880cbb755743b3630d0d40acf01c134bc5e9b6fc9339e92",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "build-interactive-particle-trail",
+      "collection": "features",
+      "category": "pointer-effects",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/pointer-effects/build-interactive-particle-trail",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "35686d3872f835602be50b3694611ad369e6f53aaf09960c5ed12ddfd8ea6833",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "build-threejs-scroll-worlds",
+      "collection": "features",
+      "category": "scroll",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/scroll/build-threejs-scroll-worlds",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "426e37af4f6ba3f5da4fddefe4d9f58245f22d09c09a53be0079e9ac2f370e49",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "build-wireframe-scan-reveal",
+      "collection": "features",
+      "category": "layout-details",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/layout-details/build-wireframe-scan-reveal",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "59a3c7a7acc96d9e19443781dbecc12bb526b805453d8210d6169e549e6516d9",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "cinematic-gsap-lenis-motion-system",
+      "collection": "specialists",
+      "category": "design-engineering",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/specialists/design-engineering/cinematic-gsap-lenis-motion-system",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "29e338724154efc7a5c59fc03b3dccffb5b37bc75dab54b38440d97a834af4eb",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "cinematic-scroll-storytelling",
+      "collection": "features",
+      "category": "scroll",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/scroll/cinematic-scroll-storytelling",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "756392544a320a8e9dfa95a475e4f6311846157c65edd5bca39dc83b42ee0508",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "clean-minimal-beige-light-mode",
+      "collection": "recipes",
+      "category": "page-layouts",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/page-layouts/clean-minimal-beige-light-mode",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "3bce95da822f61e82116eba77149006f4fdaa21658aa4a96e1a7faf0c788e0c0",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "cobejs",
+      "collection": "foundations",
+      "category": "web-libraries",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/foundations/web-libraries/cobejs",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "7d14841db49c31b24bf4d25423fc59883f6b92a631a1cd95beb3bc102aaa6055",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "company-logos",
+      "collection": "workflows",
+      "category": "asset-production",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/asset-production/company-logos",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "4481a4b30cf7fc233871c4cebe9319fe290ad31875e7dcefdca7cdbcdfea4006",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "compose-a-woodland-landing-page",
+      "collection": "recipes",
+      "category": "page-layouts",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/page-layouts/compose-a-woodland-landing-page",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "5914988eaf0f51ff722af0239d0b2b2d566a7e776f21ef2d2224199a6e35d4f8",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "container-lines",
+      "collection": "features",
+      "category": "layout-details",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/layout-details/container-lines",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "f99e08e9c4c0192e94bc3a2e6ff0a0354b0546810825ba2a2834c3f6443d2073",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "corner-diagonals",
+      "collection": "features",
+      "category": "layout-details",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/layout-details/corner-diagonals",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "bfac61a82630a7bd9c6876c0b0c01ad17549daa730192bf0340eec5581e72f16",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "corner-lasers",
+      "collection": "features",
+      "category": "layout-details",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/layout-details/corner-lasers",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "489291ad248aca34ca9b4535ba98f26bee866023aafa5632efc3b5f24d268220",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "create-photo-grid-ripples",
+      "collection": "features",
+      "category": "visual-effects",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/visual-effects/create-photo-grid-ripples",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "14753198244484b7cbeb796980a453625c1fa31e181b2921cf5d3836f3b40198",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "css-alpha-masking",
+      "collection": "features",
+      "category": "visual-effects",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/visual-effects/css-alpha-masking",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "0471c8fef0448eb28a46e0321059b3750da36c888441fa1d3e2536749def6931",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "css-border-gradient",
+      "collection": "features",
+      "category": "layout-details",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/layout-details/css-border-gradient",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "80fa3ab6080214b35fd6aaff0575351fa7510398957725f71de877ade2490386",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "dark-blue-contrasting-clean",
+      "collection": "recipes",
+      "category": "page-layouts",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/page-layouts/dark-blue-contrasting-clean",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "449c464b80ddf589ea0b9da8defa28ffc2783b59aade517009827d9042185787",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "dark-glass-clean-layout",
+      "collection": "recipes",
+      "category": "page-layouts",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/page-layouts/dark-glass-clean-layout",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "0bfe498db214ebb1c9fc391ab7b132330359e5e40224858fe5000a5ab79f125a",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "design-neoclassical-pages",
+      "collection": "recipes",
+      "category": "page-layouts",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/page-layouts/design-neoclassical-pages",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "731613c4c39054a77f7b5485a9d67dd57d2e2c51a446063fc87dc5db3fec5712",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "dither-ascii-ink-hover",
+      "collection": "features",
+      "category": "pointer-effects",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/pointer-effects/dither-ascii-ink-hover",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "1ebee0b1edf87bd365aa3d298344ac225311846babe1512a6b688103a7df72f8",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "dither-background",
+      "collection": "features",
+      "category": "backgrounds-scenes",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/backgrounds-scenes/dither-background",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "ba6f2fe9f4aa150d86cf763ff54cfa8b89b025a39e51afc110522d19fe6e173f",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "dither-laser-dark-mode",
+      "collection": "features",
+      "category": "backgrounds-scenes",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/backgrounds-scenes/dither-laser-dark-mode",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "bc707fc7a31e554003064172d468cc0dcb1fb722f403933cbf19200346848645",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "documentary-brutalist-agency",
+      "collection": "recipes",
+      "category": "page-layouts",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/page-layouts/documentary-brutalist-agency",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "8f5fc658196191cc76bf6952463efaa5034247c06e97efc44bebe9fa65db86fb",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "editorial-portfolio-chapters",
+      "collection": "recipes",
+      "category": "page-layouts",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/page-layouts/editorial-portfolio-chapters",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "d5a66ff861a43911b285a3e11ec4118e684dccfb2ac5d96e2867bb79b9d20b33",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "editorial-service-booking",
+      "collection": "recipes",
+      "category": "page-layouts",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/page-layouts/editorial-service-booking",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "5e31da5ce02224115128884e2fae4421e99b7bd51cabea70b350eb0d9a0982cc",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "editorial-tech",
+      "collection": "recipes",
+      "category": "page-layouts",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/page-layouts/editorial-tech",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "4f5dae1e615ccdb0aaff54599ca2c4d5a9003f429a4a15f37a2386bc9244f398",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "falling-leaves",
+      "collection": "features",
+      "category": "visual-effects",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/visual-effects/falling-leaves",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "9e2769fa3c4630302f482286486956d4ca9a59fc0d91f3d000045acc859467a6",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "fire-paper-loader",
+      "collection": "features",
+      "category": "visual-effects",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/visual-effects/fire-paper-loader",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "f6adf160e7adf58188d5c4574889c90b645ad465c8da86a1749be179063b0987",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "fold-origami-lettering",
+      "collection": "features",
+      "category": "typography",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/typography/fold-origami-lettering",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "9ee2c3151d7d10dfec5f9ad38ac56245182d04fb0878b0346073cae8545f1d7e",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "framed-grid-layout",
+      "collection": "recipes",
+      "category": "page-layouts",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/page-layouts/framed-grid-layout",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "9bce9c1ba9e164c96203b4adea3eff62183afd8b239d8085188c84b4ce896855",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "framed-tech-dark-border-gradient",
+      "collection": "recipes",
+      "category": "page-layouts",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/page-layouts/framed-tech-dark-border-gradient",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "c8575fbf097c151ed490d9c1e5a0e13d3d1314617fb187b5c994eee20e430900",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "funky-purple-container-tech",
+      "collection": "recipes",
+      "category": "page-layouts",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/page-layouts/funky-purple-container-tech",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "f1a20fa59b944a96179282ce51687f9d4eb642c9dc7ea6fdbe0344020577ab3c",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "generate-ledger-logo-register",
+      "collection": "workflows",
+      "category": "asset-production",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/asset-production/generate-ledger-logo-register",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "3945ba071b46b40c5d980fc84b8860f858e6ca96cb7acd218931b5c335ea30b3",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "glass-dark-mode-clock",
+      "collection": "features",
+      "category": "visual-effects",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/visual-effects/glass-dark-mode-clock",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "f240fb79d871cd9f1083a06086dfc6396f63e15edbd7524721044a7d6dff3ac2",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "glass-dark-ui",
+      "collection": "features",
+      "category": "visual-effects",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/visual-effects/glass-dark-ui",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "fc22314145ca5ba60f65f1839566cc4318356cf72ff7fa2d929450f6d832d997",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "globe-gl",
+      "collection": "foundations",
+      "category": "web-libraries",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/foundations/web-libraries/globe-gl",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "7a74b4c1fb638cb74c9e391c355cd1b930cf78b947914398676a7d854374e58e",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "globe-particles",
+      "collection": "features",
+      "category": "backgrounds-scenes",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/backgrounds-scenes/globe-particles",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "1dce11e1c83e2a61f4de8138616a6e047bf397108be9e7b3fe4e70bf606ea2f5",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "gooey-blob-system",
+      "collection": "features",
+      "category": "visual-effects",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/visual-effects/gooey-blob-system",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "1e225694282e781c62673c02f506788e67bb559d4239f3ccf281df6eb8418c71",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "gradient-border-flashlight",
+      "collection": "features",
+      "category": "layout-details",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/layout-details/gradient-border-flashlight",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "82b3bc8f167a96d142b6dbd50bf49a924c941cd050f17bb180a0babfc526592f",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "gsap",
+      "collection": "foundations",
+      "category": "web-libraries",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/foundations/web-libraries/gsap",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "0889fdef595615039d2db19a456afea244842be5f8a7a27890ed439b828e0d00",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "gsap-scrolltrigger-storytelling",
+      "collection": "features",
+      "category": "scroll",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/scroll/gsap-scrolltrigger-storytelling",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "5fffe322ba65ecff133ac4ab000217127cf13b8f7dafd48998b10b70c7de8881",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "high-contrast-skeuomorphic-clean",
+      "collection": "recipes",
+      "category": "page-layouts",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/page-layouts/high-contrast-skeuomorphic-clean",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "4367f5f9aa9642c73daa218183edaaa344c40cf7632814da6f0898e9e20b345d",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "horizontal-scroll-scenes",
+      "collection": "features",
+      "category": "scroll",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/scroll/horizontal-scroll-scenes",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "13209cf61bb7550b10195edd7e72ab5d764086d23f508453db4a5a414d104d54",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "html-demo",
+      "collection": "workflows",
+      "category": "design-tooling",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/design-tooling/html-demo",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "2cd3a6913ebae16d49d4a5047e37badc1e5579b62f30caecb9d5dea24582b8a6",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "image-first-grid-layout",
+      "collection": "recipes",
+      "category": "page-layouts",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/page-layouts/image-first-grid-layout",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "29023d44da26541abd704d68f69bc00d16288dde2b780f9a2b45facbcde094ab",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "image-to-code",
+      "collection": "workflows",
+      "category": "design-tooling",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/design-tooling/image-to-code",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "cc5ca58ff86ce84203263c6caa94922ef710be83bce18e1ee779c21378f1a8ac",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "ink-brush-heading",
+      "collection": "features",
+      "category": "typography",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/typography/ink-brush-heading",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "1e1812fee926167e48161fd370eb0e36e21715ad083546a7326a460167032ef6",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "landing-page",
+      "collection": "recipes",
+      "category": "page-layouts",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/page-layouts/landing-page",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "e5a5b9488c3a8ff56ceb2580df223a4ab34ca1fc307ed6410a7cb27c34906c2f",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "light-mode-paper-technical",
+      "collection": "recipes",
+      "category": "page-layouts",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/page-layouts/light-mode-paper-technical",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "376039fefb71a55fd8dc9d31fb0373856547339e5157ff8f6ed93ca1c72ab177",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "light-threejs-backgrounds",
+      "collection": "features",
+      "category": "backgrounds-scenes",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/backgrounds-scenes/light-threejs-backgrounds",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "82f4f84061bfb38bb38de182c9b72f04f456033ef2195f7b59d744d348fe52b5",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "liquid-metal-border",
+      "collection": "features",
+      "category": "layout-details",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/layout-details/liquid-metal-border",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "e8035d5bf304d718b3ff69bc26fc1728722a3971fec245010a5ffc1a95dad6ed",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "marquee-loop",
+      "collection": "features",
+      "category": "typography",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/typography/marquee-loop",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "016210c5505d2f006f770fcf0791e290411fb58813a38f4201fbda4c31fd74b1",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "masked-reveal",
+      "collection": "features",
+      "category": "visual-effects",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/visual-effects/masked-reveal",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "2b317cd45991ff9c68a95e0f3721526e49f8b2c8d9e542297171825b015ced24",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "matterjs",
+      "collection": "foundations",
+      "category": "web-libraries",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/foundations/web-libraries/matterjs",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "0475ce986488f878d23fc706bd91ba06214b0bcdf78d108b0726a63814b894df",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "mesh-gradient-dark-blue-clean",
+      "collection": "recipes",
+      "category": "page-layouts",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/page-layouts/mesh-gradient-dark-blue-clean",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "c9a6b4e9374cec3a2834cfa98ef53068071164a21fc1e76c3e9f38ed68b3e303",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "neoclassical-ledger-ui",
+      "collection": "recipes",
+      "category": "page-layouts",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/page-layouts/neoclassical-ledger-ui",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "826dc942f6676c982a9bae9de15df3cecd33a4f6782c4a07a2b516d5c8a362e1",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "nested-container-clean-agency",
+      "collection": "recipes",
+      "category": "page-layouts",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/page-layouts/nested-container-clean-agency",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "8474ebebbcaed9cf477b1a6fca42908640dd64c18e0331be41a6daff5d247551",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "nested-container-frames",
+      "collection": "features",
+      "category": "layout-details",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/layout-details/nested-container-frames",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "886a0c3db445ecc3cffcabccc01519910e821baf252953b907a9ca2cc7079122",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "number-details",
+      "collection": "features",
+      "category": "layout-details",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/layout-details/number-details",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "0bd28d36621e53588708fb2657dd32dbb5ae5ba8afcd81919ecb526a8f43db9c",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "operational-enterprise-ai",
+      "collection": "recipes",
+      "category": "page-layouts",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/page-layouts/operational-enterprise-ai",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "03d00550fdeb5edd4a9e3055fe4441f352a692e20c0e47f2357829afcdf81f87",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "orange-clean-paper-saas",
+      "collection": "recipes",
+      "category": "page-layouts",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/page-layouts/orange-clean-paper-saas",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "cfb069543ead8988ec26f828d67171e185b77d375017986b75a0a710d3aed445",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "paint-ink-on-scroll",
+      "collection": "features",
+      "category": "scroll",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/scroll/paint-ink-on-scroll",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "b56dbed5e3b7859e3dc4d3440aafa492e8eba97c5ed1227b1691108e74daf0d5",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "painted-product-showcase",
+      "collection": "recipes",
+      "category": "page-layouts",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/page-layouts/painted-product-showcase",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "8bccffe6ef2e126b96cc012c25dda1f511e6362af39fa0c319f82b7433a55602",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "paper-cinder-transition",
+      "collection": "features",
+      "category": "visual-effects",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/visual-effects/paper-cinder-transition",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "0a83365eab504412d0b65830fe5dde5fcea4061aae9eb6d6e84db584e26e80ca",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "pointer-trail-emitter",
+      "collection": "features",
+      "category": "pointer-effects",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/pointer-effects/pointer-trail-emitter",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "81d8927dde2107d7199d89b9fcfa0346c8bef8d112f87e0247b765d193080240",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "pollen-pointer-trail",
+      "collection": "features",
+      "category": "pointer-effects",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/pointer-effects/pollen-pointer-trail",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "436db2d64defb1ba547f6e3afb823626d8be1320d3ee6c698fcee9c6f4d90deb",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "pricing-page",
+      "collection": "recipes",
+      "category": "page-layouts",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/page-layouts/pricing-page",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "925009f1c3dfd662aaccd8ad082acd161a1a4f4a0a134b1649db6ae7fe338cca",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "product-proof-saas",
+      "collection": "recipes",
+      "category": "page-layouts",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/page-layouts/product-proof-saas",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "3d25d14d4cefd5c32ec9f27c99e043f637916fbe0f06ffc5815f5075d496117c",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "progressive-blur",
+      "collection": "features",
+      "category": "visual-effects",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/visual-effects/progressive-blur",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "d44041d91b5e92c43e7f3e541022c140d9327da2caf9f177c4f77d0a3acdd077",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "project-scan-ui",
+      "collection": "workflows",
+      "category": "design-tooling",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/design-tooling/project-scan-ui",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "f601e2b7d9ec572118c653960846051421bcf2672bc36a9897899da94eb93650",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "rain-on-controls",
+      "collection": "features",
+      "category": "visual-effects",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/visual-effects/rain-on-controls",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "85f1eb521dedfb262549b5c01c3199533cba41228e5b2bea0ea32807337704f4",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "refract-rain-glass",
+      "collection": "features",
+      "category": "visual-effects",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/visual-effects/refract-rain-glass",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "b8bc5e6ab219a2d356084c0b19467d406f9de6bf6ec68c782e0250a3bb333019",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "relight-windblown-portraits",
+      "collection": "features",
+      "category": "visual-effects",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/visual-effects/relight-windblown-portraits",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "43fd0b857cf0f6fa7d02d178d2262d6a92f33a2f2c58d4ac57748f61ce6016a8",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "render-depth-snow",
+      "collection": "features",
+      "category": "visual-effects",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/visual-effects/render-depth-snow",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "01331bb63841cbeebaa01826700832a4cd3cf8bb21c0437f0832d3e0c31bf14a",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "reveal-hover-effect",
+      "collection": "features",
+      "category": "pointer-effects",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/pointer-effects/reveal-hover-effect",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "96dec8a4e4f8ec88fbecc2f04057ec016c1c5e07d31d2715350f245d41f03790",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "reveal-ink-on-hover",
+      "collection": "features",
+      "category": "pointer-effects",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/pointer-effects/reveal-ink-on-hover",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "9f99944e7942af10448a05900f32ec1b369633be83e8e5c5252be74769420665",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "scroll-mesh-survey",
+      "collection": "features",
+      "category": "scroll",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/scroll/scroll-mesh-survey",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "d36c6d6c9a47c76fc2dbb7d6b601c7a49328c113ed630c9d80e2f528f3f1bb19",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "scroll-progress-timeline",
+      "collection": "features",
+      "category": "scroll",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/scroll/scroll-progress-timeline",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "4ebf00887df7a165786ef9d046051e6a598e5a0aa97ad850e85472c11647ca44",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "scroll-scrubbed-object-handoff",
+      "collection": "features",
+      "category": "scroll",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/scroll/scroll-scrubbed-object-handoff",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "b9161e6e244dcbd764669e69637567c9a4b6f5ceb5a95118402caddc0743639f",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "scroll-scrubbed-visual-sequence",
+      "collection": "features",
+      "category": "scroll",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/scroll/scroll-scrubbed-visual-sequence",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "138fd45252a91704582a9d1f8035b2df66cb58cd3f2a1c7f5777dfec91f099d5",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "scroll-scrubbed-word-reveal",
+      "collection": "features",
+      "category": "scroll",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/scroll/scroll-scrubbed-word-reveal",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "7b7e96450b3fe28be344f67029eb6723e766626c44de3a1a446fd1abf312bb8c",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "scroll-world-storytelling",
+      "collection": "features",
+      "category": "scroll",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/scroll/scroll-world-storytelling",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "05a529fbf653201074a1a12cb9e959aaba27fa3574e3c9d3accf5f5d40a45b3f",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "shaders-cursor-ripples",
+      "collection": "features",
+      "category": "pointer-effects",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/pointer-effects/shaders-cursor-ripples",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "c1a1bb4376166d3f0688ec0655f9a750bf587a0e949abe5b6fe9ffe5cceaf287",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "skeuomorphic-ui",
+      "collection": "recipes",
+      "category": "page-layouts",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/page-layouts/skeuomorphic-ui",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "f117018ef38d8aea27b04d9464ccc16b2fb53ad77b9d19a5c2980afc807eddcd",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "solar-duotone-bold",
+      "collection": "recipes",
+      "category": "page-layouts",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/page-layouts/solar-duotone-bold",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "9052103e97e48c8d5d9a7e6027b2c2631c9edbf41de4183404a5abfbe4819a26",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "split-layout-technical",
+      "collection": "recipes",
+      "category": "page-layouts",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/page-layouts/split-layout-technical",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "800c29c874621cdfe176a837fb7d36c5e292345737aa5c0f742b0d8d500c53f9",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "staggered-word-reveal",
+      "collection": "features",
+      "category": "typography",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/typography/staggered-word-reveal",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "62d8ba32f1387254ffb4651ac2ebdac188924d879e4b8dc56ec5d3a1e58b0596",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "sylva-field-guide-layout",
+      "collection": "recipes",
+      "category": "page-layouts",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/page-layouts/sylva-field-guide-layout",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "061e5b8a7c70ca3d5750d7624f683956bf5ea3ab8ff408f128ace5453e4c6dc7",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "tailwindcss",
+      "collection": "foundations",
+      "category": "web-libraries",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/foundations/web-libraries/tailwindcss",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "8481799e5570c6fdc2e24bfffcc92448bc86b3916c499e512d84951a5b7cc59a",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "tech-green-dark-mode-modern",
+      "collection": "recipes",
+      "category": "page-layouts",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/page-layouts/tech-green-dark-mode-modern",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "b9ab09fe2809c3e529b90243eab4db82191581c8cb9c405285bbbd9623a4744d",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "technical-wireframe-info-layout",
+      "collection": "recipes",
+      "category": "page-layouts",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/recipes/page-layouts/technical-wireframe-info-layout",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "56b1b11e1f8a727daae72882d7074b776dbdb30c23ac5d6fec9cbb554c100a02",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "thinking-orbs",
+      "collection": "features",
+      "category": "visual-effects",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/visual-effects/thinking-orbs",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "f4b903f93a6f84d75ed69a89617c254fc68efb12549cf199ed401919332ae678",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "threejs",
+      "collection": "foundations",
+      "category": "web-libraries",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/foundations/web-libraries/threejs",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "482e7838076af3d44bfe4d0514abe1254595981b81352d0786dca403d7c3856a",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "threejs-landscape",
+      "collection": "features",
+      "category": "backgrounds-scenes",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/backgrounds-scenes/threejs-landscape",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "4cf5029773e21b38945fdb8339ff466509496ddffcc795a8154d89583775daf4",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "threejs-towers",
+      "collection": "features",
+      "category": "backgrounds-scenes",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/backgrounds-scenes/threejs-towers",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "694e78ac0f08c5737093347a88c82f8645951d6c57e3fe1eec98979fb6a5904f",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "threejs-weather",
+      "collection": "features",
+      "category": "backgrounds-scenes",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/backgrounds-scenes/threejs-weather",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "1398dd833588857f630e7281d5f10f0ad7c5376be9474dbbfb44baae23b5743c",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "unicorn-studio",
+      "collection": "foundations",
+      "category": "web-libraries",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/foundations/web-libraries/unicorn-studio",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "db1b6ae3266323fbd7c3aa2943717f739f5fa5d34cdcb51e62ca37a0640b499d",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "vantajs",
+      "collection": "foundations",
+      "category": "web-libraries",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/foundations/web-libraries/vantajs",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "de008af54bc56632ecc2c58de402dd9bcd14d146fb22ff75680056751f0792cf",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "webgl-3d-object",
+      "collection": "features",
+      "category": "backgrounds-scenes",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/backgrounds-scenes/webgl-3d-object",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "e41660a49306544d3128eb9e03a888036d0523afa2062acfe7275f2e548b6e67",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "webgl-landing-steering",
+      "collection": "specialists",
+      "category": "design-engineering",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/specialists/design-engineering/webgl-landing-steering",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "34a17138ed31835ae05d735457ebf86d665289311eda6e9e544093a3b531baff",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "webgl-laser",
+      "collection": "features",
+      "category": "backgrounds-scenes",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/features/backgrounds-scenes/webgl-laser",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "176958dbd7552821f2789c8e20f8b8e1b771f1048039d8c34c302faf129b05c6",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "release-threeui-demo",
+      "collection": "workflows",
+      "category": "publishing",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/publishing/release-threeui-demo",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "1dd9e587206c7673c2781ca682e02fcf4bf10ac87bab74de55fd1f205fc58e77",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "workflow-progress-screenshots",
+      "collection": "workflows",
+      "category": "capture",
+      "roles": [
+        "critic",
+        "auditor",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/capture/workflow-progress-screenshots",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "edeb8b3b5cac02c364dd403ba70d1a53b426d4121770fe7426ad11c69c9d85ad",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "workflow-score-to-target",
+      "collection": "workflows",
+      "category": "verification",
+      "roles": [
+        "auditor",
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/verification/workflow-score-to-target",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "ad6bda76ad897cb36f877cd2a1a9ac73b26ad066765b5535886490c84dcd7141",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "workflow-ship-change",
+      "collection": "workflows",
+      "category": "publishing",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/publishing/workflow-ship-change",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "4d4caac998d2ced2b3e8609f9a482cda7f6d546a622d6744879a104c00dfafe1",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "workflow-threads-manager",
+      "collection": "workflows",
+      "category": "project-delivery",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/Skills",
+      "destination": "library/workflows/project-delivery/workflow-threads-manager",
+      "revision": "7064d61dc9e1df72e561bff9f7d3d4b039b22a86",
+      "sha256": "4328327ada542ea73522c6c0b7328a0cee9aae9b2a16d1599944ebd84b92d5ae",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "atelier-colour-analysis",
+      "collection": "specialists",
+      "category": "colour",
+      "roles": [
+        "critic",
+        "auditor"
+      ],
+      "source": "https://github.com/LemonFace0309/charles-skills",
+      "destination": "library/specialists/colour/atelier-colour-analysis",
+      "revision": "local-adaptation:atelier-v2-2026-12-11",
+      "sha256": "5852debae9869a7aa112ee2e6ec80d61ceaaa70cf300704c19427530e2a896c5",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "atelier-hero-mockups",
+      "collection": "specialists",
+      "category": "art-direction",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/LemonFace0309/charles-skills",
+      "destination": "library/specialists/art-direction/atelier-hero-mockups",
+      "revision": "local-adaptation:atelier-v2-2026-12-11",
+      "sha256": "9929b7964b79009ba81f48d0886fb361e75620e231e24cdba85d0f5eae914253",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "atelier-high-craft",
+      "collection": "specialists",
+      "category": "art-direction",
+      "roles": [
+        "art-director",
+        "builder"
+      ],
+      "source": "https://github.com/LemonFace0309/charles-skills",
+      "destination": "library/specialists/art-direction/atelier-high-craft",
+      "revision": "local-adaptation:atelier-v2-2026-12-11",
+      "sha256": "f355d144a3aa5f7d144292e63ad314b4c329d035e7625293b3598cd87febfa9b",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "atelier-interaction-design",
+      "collection": "specialists",
+      "category": "interaction",
+      "roles": [
+        "experience-designer",
+        "builder"
+      ],
+      "source": "https://github.com/LemonFace0309/charles-skills",
+      "destination": "library/specialists/interaction/atelier-interaction-design",
+      "revision": "local-adaptation:atelier-v2-2026-12-11",
+      "sha256": "d5b6de3fd625d04f58ba8065d6f6bd77a020062ea6f622a08d3db01becef5563",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "atelier-polish",
+      "collection": "specialists",
+      "category": "polish",
+      "roles": [
+        "builder",
+        "critic"
+      ],
+      "source": "https://github.com/LemonFace0309/charles-skills",
+      "destination": "library/specialists/polish/atelier-polish",
+      "revision": "local-adaptation:atelier-v2-2026-12-11",
+      "sha256": "3a65e8d948b788adc18195adfe53d70052da9f2304e380a9fdb0c265920bd96b",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "atelier-unslop",
+      "collection": "specialists",
+      "category": "critique",
+      "roles": [
+        "critic"
+      ],
+      "source": "https://github.com/LemonFace0309/charles-skills",
+      "destination": "library/specialists/critique/atelier-unslop",
+      "revision": "local-adaptation:atelier-v2-2026-12-11",
+      "sha256": "d63bfe47e8a1fb16b024832334afd9d9c222aa763ca8aacc1025363e7886fe6c",
+      "status": "legacy-installed"
+    },
+    {
+      "id": "threeui-community",
+      "collection": "foundations",
+      "category": "component-libraries",
+      "roles": [
+        "builder"
+      ],
+      "source": "https://github.com/MengTo/threeui",
+      "destination": "library/foundations/component-libraries/threeui-community",
+      "revision": "npm:@designcodeio/threeui@1.2.0",
+      "sha256": "7e46fbc3e842189b876cf753e375d13ef275b6057483f9c75aec322fa828bf0d",
+      "status": "legacy-installed"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "prototype",
+      "reason": "Existing local source has no established upstream attribution or licence. Kept installed locally; not republished. Atelier Prototype and emil-prototype remain available."
+    }
+  ],
+  "note": "Organisation of the pre-existing library; does not retroactively certify source security. No personal exemplars imported."
+}

@@ -19,7 +19,7 @@ Identify the mode, requested surface and scope, platform/stack, established dire
 
 - **Critique:** inspect rendered evidence and return opinions with reasons and suggested fixes. No edits to the target, live-page CSS injection, or automatic implementation.
 - **Audit:** check named requirements and report pass, fail, or untested with evidence. No fixes unless requested. Automated checks do not establish complete accessibility conformance.
-- **Tweak:** implement the requested local change, preserve the surrounding design, and verify affected states. Do not start a redesign, generation batch, or project-wide audit.
+- **Tweak:** implement the requested local change, preserve the surrounding design, and verify affected states. A bounded correction to existing tokens across known consumers is also a tweak; the number of consumers does not itself make it a build. Do not start a redesign, generation batch, or project-wide audit.
 - **Prototype:** build an isolated runnable exploration of a stated question. Mark simulated data and missing integrations. Finish with the experiment and findings; integration, commits, and publishing require authorization in the task.
 - **Build/redesign:** implement the requested surface using a concise direction, existing stack, and relevant requirements. A plan does not introduce an approval gate unless the user requested one or a consequential unresolved choice requires input.
 - **Ingest/find:** follow Curator's intake or retrieval path. New material stays staged until review and eval requirements pass.

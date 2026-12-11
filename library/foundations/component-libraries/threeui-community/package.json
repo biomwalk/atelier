@@ -1,0 +1,9 @@
+{
+  "name": "atelier-threeui-reference",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pinned ThreeUI Community dependency reference for Atelier",
+  "dependencies": {
+    "@designcodeio/threeui": "^1.2.0"
+  }
+}

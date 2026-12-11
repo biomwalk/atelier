@@ -1,0 +1,17 @@
+{
+  "id": "atelier-unslop",
+  "source": "https://github.com/LemonFace0309/charles-skills",
+  "revision": "local-adaptation:atelier-v2-2026-12-11",
+  "installed_snapshot_sha256": "4ba9d70d4a626049663a938747ef20cbf960137c63f36d73e1d6d09b5b472b40",
+  "license_source": {
+    "source": "https://github.com/LemonFace0309/charles-skills",
+    "revision": "4852e8fbbebb1402d5b36ff1015c11918c47085e",
+    "licence": "MIT (with credited CC BY 4.0 material in Unslop)",
+    "notices": "library/sources/LemonFace0309--charles-skills"
+  },
+  "changes": [
+    "Contract reference made location-independent."
+  ],
+  "publication": "Existing installed source snapshot; cache files omitted. Collection/role metadata added without adopting upstream workflow authority.",
+  "additional_attribution": "Adapted from heydamir/unslop by Damir Sokolovsky, CC BY 4.0; retained README credits. Local scope and lifecycle edits are modifications."
+}

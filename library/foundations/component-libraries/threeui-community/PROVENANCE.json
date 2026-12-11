@@ -1,0 +1,14 @@
+{
+  "id": "threeui-community",
+  "source": "https://github.com/MengTo/threeui",
+  "revision": "npm:@designcodeio/threeui@1.2.0",
+  "installed_snapshot_sha256": "6a5f9abc7b00603c7f58ce3a550e0853f60fac4e1684eb06d516cc4d1fa18fbd",
+  "license_source": {
+    "source": "https://github.com/MengTo/threeui",
+    "revision": "npm:@designcodeio/threeui@1.2.0",
+    "licence": "MIT",
+    "notices": "library/sources/MengTo--threeui"
+  },
+  "changes": [],
+  "publication": "Existing installed source snapshot; cache files omitted. Collection/role metadata added without adopting upstream workflow authority."
+}

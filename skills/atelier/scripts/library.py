@@ -205,7 +205,9 @@ def main():
    if args.role and args.role not in x['roles']:continue
    if args.track and args.track!=x['track']:continue
    hay=token_set(' '.join([x['id'],x['summary'],x.get('collection',''),x.get('category',''),*x['tags'],*x['triggers']]))
-   score=len(query&hay)
+   identity=token_set(x["id"]);category=token_set(x.get("category", ""))
+   score=len(query&hay)+3*len(query&identity)+2*len(query&category)
+   if args.query.strip().lower()==x["id"]:score+=50
    if score or not query:matches.append((score,x))
   print(json.dumps([x for _,x in sorted(matches,key=lambda t:(-t[0],t[1]['id']))[:20]],indent=2))
  return 0

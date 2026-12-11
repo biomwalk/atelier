@@ -13,14 +13,14 @@ Start with the interaction’s purpose, platform, and the project’s existing s
 
 | Need | Read |
 | --- | --- |
-| Interaction principles, feedback, and motion judgment | `../atelier-interaction-design/SKILL.md` |
-| Detailed engineering taste | `../emil-design-eng/SKILL.md` |
-| New UI motion or multi-element choreography | `../animate/SKILL.md` or `../choreograph/SKILL.md` |
-| Motion review or frame drops | `../review-animations/SKILL.md` or `../animation-performance/SKILL.md` |
-| Drag, swipe, or interruption | `../gestures/SKILL.md` or `../interrupt-ui/SKILL.md` |
-| GSAP timelines and scroll scenes | `../gsap-core/SKILL.md`, then `../gsap-timeline/SKILL.md` or `../gsap-scrolltrigger/SKILL.md` |
-| GSAP in React | `../gsap-react/SKILL.md` |
-| 3D scene foundations | `../threejs-fundamentals/SKILL.md` |
+| Interaction principles, feedback, and motion judgment | `../../library/specialists/interaction/atelier-interaction-design/SKILL.md` |
+| Detailed engineering taste | `../../library/specialists/design-engineering/emil-design-eng/SKILL.md` |
+| New UI motion or multi-element choreography | `../../library/specialists/motion/animate/SKILL.md` or `../../library/specialists/motion/choreograph/SKILL.md` |
+| Motion review or frame drops | `../../library/specialists/motion/review-animations/SKILL.md` or `../../library/specialists/motion/animation-performance/SKILL.md` |
+| Drag, swipe, or interruption | `../../library/specialists/motion/gestures/SKILL.md` or `../../library/specialists/motion/interrupt-ui/SKILL.md` |
+| GSAP timelines and scroll scenes | `../../library/foundations/gsap/gsap-core/SKILL.md`, then `../../library/foundations/gsap/gsap-timeline/SKILL.md` or `../../library/foundations/gsap/gsap-scrolltrigger/SKILL.md` |
+| GSAP in React | `../../library/foundations/gsap/gsap-react/SKILL.md` |
+| 3D scene foundations | `../../library/foundations/threejs/threejs-fundamentals/SKILL.md` |
 | 3D animation, shaders, or pointer interaction | Corresponding `threejs-animation`, `threejs-shaders`, or `threejs-interaction` skill |
 
 Read only the specialists needed. Use `../atelier/catalogue.json` to find other installed animation skills. For prototype mechanics use `atelier-prototype`.
@@ -31,4 +31,4 @@ Verify the changed motion in context: repeat and interrupt it, use keyboard and 
 
 ## Optional library material
 
-Named specialist packs outside this repository are optional. Check the catalogue and installed files before loading them. When absent, use this role and the shared contract directly; do not invent a successful external skill read or require installing a pack to finish a routine task. The public core excludes imported packs and personal references.
+Named specialist packs outside this repository are optional. Check the catalogue and installed files before loading them. When absent, use this role and the shared contract directly; do not invent a successful external skill read or require installing a pack to finish a routine task. The repository catalogue includes imported library material with provenance and review status; personal references remain separate.

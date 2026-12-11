@@ -1,0 +1,14 @@
+{
+  "id": "frontend-design",
+  "source": "https://github.com/anthropics/skills",
+  "revision": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+  "installed_snapshot_sha256": "7e9c2af00fd5b3144f49ce6fb1b16037b392ab9c2f049423b0b6114d99381ba2",
+  "license_source": {
+    "source": "https://github.com/anthropics/skills",
+    "revision": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "licence": "Apache-2.0",
+    "notices": "library/sources/anthropics--skills"
+  },
+  "changes": [],
+  "publication": "Existing installed source snapshot; cache files omitted. Collection/role metadata added without adopting upstream workflow authority."
+}

@@ -1,8 +1,8 @@
 {
   "status": "passed",
-  "framework_sha256": "2d4f1ee2bef36123d751bd9a971f7ba51f2bbb2254eb9bffa033ebbde165daec",
+  "framework_sha256": "ba2b6b9168e8c3a158c2caa12df6c4def03e2c2c4f2ad4ea19fba5a893e4a366",
   "suite_sha256": "ef66d4cf9bfddd32e601824ea5d2a0f99bcf48c0062eb0191b3375363875d071",
-  "evaluator": "fresh feature_names_eval public 2026-12-11",
+  "evaluator": "fresh sorted-library evaluator /root/sorted_library_eval, 2026-12-11",
   "method": "independent routing-and-behavior-plan review",
   "case_count": 20,
   "failures": [],

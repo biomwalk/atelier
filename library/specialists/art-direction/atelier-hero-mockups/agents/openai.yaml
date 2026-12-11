@@ -1,0 +1,4 @@
+interface:
+  display_name: "Atelier Hero Mockups"
+  short_description: "Explore landing-page heroes as image mockups"
+  default_prompt: "Use $atelier-hero-mockups for this design task, within the requested scope."
