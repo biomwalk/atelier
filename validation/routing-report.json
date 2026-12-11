@@ -1,8 +1,8 @@
 {
   "status": "passed",
-  "framework_sha256": "1b91def0eb3676bde1a1de516b3b8f01d86c9d75841a85d9b9a9ec6a87912fac",
+  "framework_sha256": "2d4f1ee2bef36123d751bd9a971f7ba51f2bbb2254eb9bffa033ebbde165daec",
   "suite_sha256": "ef66d4cf9bfddd32e601824ea5d2a0f99bcf48c0062eb0191b3375363875d071",
-  "evaluator": "tracking_forward_review public-core plan pass; public coordinator, seven roles, Animator, Prototype and prompts read; no public baseline read",
+  "evaluator": "fresh feature_names_eval public 2026-12-11",
   "method": "independent routing-and-behavior-plan review",
   "case_count": 20,
   "failures": [],
