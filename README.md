@@ -1,40 +1,49 @@
 # Atelier
 
-A design-skill coordinator with seven roles, a curated library, and three reusable webcam-tracking skills extracted from Trackerview. Design opinions and measurable checks stay separate.
+A master design suite for directing, building, reviewing and refining digital experiences. Atelier routes each request to the right design role, drawing on a growing library of specialist skills, reusable components and personal references.
 
-## Roles
+## How it works
+
+Start with `/atelier` and describe the work. The coordinator selects a lead role and only the supporting skills the task needs, while preserving the project's design system and the scope of your request.
 
 | Role | Owns |
 |---|---|
-| Art Director | Visual direction before implementation |
+| Art Director | Visual direction, composition, typography and imagery |
 | Experience Designer | Task flow, controls, recovery and feedback |
-| Builder | Implementation and scoped changes |
-| Critic | Rendered visual critique and taste judgments |
-| Auditor | Evidence-backed pass/fail/untested checks |
-| System Steward | Tokens and reusable component contracts |
-| Curator | Intake, provenance, duplicates and retrieval |
+| Builder | Implementation, prototypes and scoped changes |
+| Critic | Rendered visual critique, taste and coherence |
+| Auditor | Evidence-backed accessibility, performance and other measurable checks |
+| System Steward | Design tokens and reusable component contracts |
+| Curator | Library intake, provenance, duplicates and retrieval |
 
-Animator and Prototype are supporting specialists. Project design systems outrank personal taste; confirmed personal references outrank optional template libraries. Individually selected exemplars and bulk imports remain separate catalogue tracks.
+Animator and Prototype provide supporting expertise. Critic keeps visual opinions separate from Auditor's checkable findings.
 
-## Tracking skills
+## A library that grows with you
 
-- `atelier-head-tracking`: estimated head position, smoothing and off-axis screen-as-window projection.
-- `atelier-eye-tracking`: iris features, calibrated regression, blink gating and gaze/dwell integration guidance.
-- `atelier-mouth-tracking`: smile/jaw coefficients, smoothing, hysteresis and stale-input release.
+Atelier maintains two distinct collections:
 
-Each includes UI-free ES modules and integration instructions. Combine them with one camera/model session. Camera activation requires an explicit enable action. No Trackerview UI, scene, CSS or media is included. These are implementation resources, not style references.
+- **Personal references:** individually selected designs, with captures and your reasons for liking them. These shape your taste within their recorded context.
+- **Reference libraries:** reusable skills, components, techniques and imported packs. These supply implementation options and inspiration.
 
-Source pin: [TrackerView-site-](https://github.com/biomwalk/TrackerView-site-/tree/3c43be7c6a89a38f68d639b488392cbac8da2cfd). SDK/model binaries are not bundled. Pure math and mocked lifecycle tests are not live-camera accuracy measurements.
+The project's design system takes precedence over personal taste, which takes precedence over general library defaults. Inferred preferences stay separate from preferences you have confirmed.
+
+“Ingest this” routes new material through classification, duplicate checks, source pinning, review and routing evaluations before making it available. The [catalogue](skills/atelier/INDEX.md) is the entry point for finding supporting capabilities; [library notes](docs/library.md) explain how they fit together.
 
 ## Use
 
-Copy the desired directories under `skills/` into your agent's skills directory. The three tracking skills work independently. Install the coordinator and role folders together for full Atelier routing. Existing skill directories should be merged deliberately rather than overwritten.
+Copy the coordinator and role directories under `skills/` into your agent's skills directory. Add supporting specialists as needed. Merge existing installations deliberately rather than overwriting a curated library.
 
-Examples: `/atelier critique this site`, `/atelier ingest this`, `use atelier-head-tracking to add a window-like perspective effect`, `use atelier-mouth-tracking to drive this animation with a smile`.
+Example requests:
 
-The portable catalogue describes this public core only. Personal captures, private preference history, imported third-party packs, legacy renderers and local run logs are not published. Optional skill names in role docs are discovery suggestions, not bundled dependencies. Your installed full catalogue remains separate.
+- `/atelier critique this site`
+- `/atelier build a pricing page using our design system`
+- `/atelier prototype this onboarding flow`
+- `/atelier refine the spacing in this component`
+- `/atelier ingest this`
 
-## Checks
+This repository contains the public framework and selected reusable resources. Your local catalogue can extend it with personal captures, private preferences and separately acquired third-party packs. Optional skills named in role documents are discovery suggestions, not bundled dependencies.
+
+## Validation
 
 ```sh
 node --test tests/*.test.mjs
@@ -42,8 +51,8 @@ python3 skills/atelier/scripts/test_library.py
 python3 skills/atelier/scripts/library.py validate
 ```
 
-For independent routing evaluations, follow `skills/atelier/evals/README.md`. The 20-case public suite keeps behavioral checks while allowing core-role fallbacks for optional packs.
+[Baseline evaluations](skills/atelier/evals/README.md) check role routing, scope, precedence and evidence requirements. Component tests check their specific behavior; neither substitutes for verification in the target application.
 
-## Publication and rights
+## Attribution and rights
 
-Published at the owner's request. No broad reuse licence is granted by this repository; the upstream Trackerview repository had no declared licence at extraction. Vendor SDKs/models have their own terms. Source attribution is preserved in each tracking skill. No personal website screenshot or third-party skill pack is redistributed.
+Source provenance and implementation limitations live with the relevant library items. No broad reuse licence is granted by this repository. Third-party resources retain their own terms; personal captures and externally acquired packs are not redistributed here.
