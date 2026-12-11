@@ -1,9 +1,9 @@
 ---
-name: atelier-eye-tracking
+name: webcam-gaze-input
 description: "Implement calibrated webcam gaze estimation from iris features, including blink gating and dwell input. Use for approximate gaze targets; head parallax alone belongs to head tracking."
 ---
 
-# Atelier Eye Tracking
+# Webcam Gaze Input
 
 Reusable tracking mechanics from Trackerview. Preserve the user's requested design; its original UI is explicitly excluded. Under Atelier, Builder leads implementation, Experience Designer owns intentional controls and recovery, and Auditor owns measured validation. This skill works independently too; it does not require the other trackers.
 

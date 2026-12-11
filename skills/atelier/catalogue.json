@@ -309,8 +309,8 @@
       }
     },
     {
-      "id": "atelier-eye-tracking",
-      "title": "Atelier Eye Tracking",
+      "id": "webcam-gaze-input",
+      "title": "Webcam Gaze Input",
       "type": "skill",
       "track": "library",
       "summary": "Calibrated iris-feature regression for approximate gaze input.",
@@ -343,8 +343,8 @@
       ],
       "license": "Owner-authorized extraction/publication; no broad reuse licence declared. Vendor SDK/model terms separate.",
       "status": "active",
-      "path": "../atelier-eye-tracking",
-      "sha256": "16bf91529562a1fbecd569f7674cb22726e76ed3a19a447ae47d0520e6e35732",
+      "path": "../../library/features/tracking/webcam-gaze-input",
+      "sha256": "d898e79af66447494e493aaabf1263871e7dcdf6e311a07ddee81843d0fe3591",
       "security": {
         "status": "local-authored",
         "note": "Public-core instructions or owner-authorized reviewed extraction. Runtime dependencies and live camera behavior not audited."
@@ -354,11 +354,16 @@
         "user_reason": "",
         "agent_interpretation": "",
         "confirmed_preferences": []
-      }
+      },
+      "collection": "features",
+      "category": "tracking",
+      "previous_ids": [
+        "atelier-eye-tracking"
+      ]
     },
     {
-      "id": "atelier-head-tracking",
-      "title": "Atelier Head Tracking",
+      "id": "head-coupled-perspective",
+      "title": "Head-Coupled Perspective",
       "type": "skill",
       "track": "library",
       "summary": "Head position and asymmetric projection for an immersive screen-as-window effect.",
@@ -391,8 +396,8 @@
       ],
       "license": "Owner-authorized extraction/publication; no broad reuse licence declared. Vendor SDK/model terms separate.",
       "status": "active",
-      "path": "../atelier-head-tracking",
-      "sha256": "c86787bad6c8059c3e5db9dac7157ce73cfc9b16e970c113277eeba8c4dffa0d",
+      "path": "../../library/features/tracking/head-coupled-perspective",
+      "sha256": "fc975070563eb87d052c778d1bd2f2683ffaa9ea16076f8e6d90a0ed7a75127a",
       "security": {
         "status": "local-authored",
         "note": "Public-core instructions or owner-authorized reviewed extraction. Runtime dependencies and live camera behavior not audited."
@@ -402,11 +407,16 @@
         "user_reason": "",
         "agent_interpretation": "",
         "confirmed_preferences": []
-      }
+      },
+      "collection": "features",
+      "category": "tracking",
+      "previous_ids": [
+        "atelier-head-tracking"
+      ]
     },
     {
-      "id": "atelier-mouth-tracking",
-      "title": "Atelier Mouth Tracking",
+      "id": "mouth-expression-input",
+      "title": "Mouth Expression Input",
       "type": "skill",
       "track": "library",
       "summary": "Smile and jaw-open coefficients with smooth hysteresis and stale-input release.",
@@ -439,8 +449,8 @@
       ],
       "license": "Owner-authorized extraction/publication; no broad reuse licence declared. Vendor SDK/model terms separate.",
       "status": "active",
-      "path": "../atelier-mouth-tracking",
-      "sha256": "57636849a2e4e7b142c39ebb671d623fc37cc7d133c932cba15c3147a918c3cd",
+      "path": "../../library/features/tracking/mouth-expression-input",
+      "sha256": "67c199535ed0b6a23dd91349991bbccaa624f07bf5a1e2d26b83a48130acf9f4",
       "security": {
         "status": "local-authored",
         "note": "Public-core instructions or owner-authorized reviewed extraction. Runtime dependencies and live camera behavior not audited."
@@ -450,7 +460,12 @@
         "user_reason": "",
         "agent_interpretation": "",
         "confirmed_preferences": []
-      }
+      },
+      "collection": "features",
+      "category": "tracking",
+      "previous_ids": [
+        "atelier-mouth-tracking"
+      ]
     },
     {
       "id": "atelier-prototype",

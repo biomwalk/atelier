@@ -1,9 +1,9 @@
 ---
-name: atelier-head-tracking
+name: head-coupled-perspective
 description: "Estimate webcam head position and implement head-coupled parallax or off-axis perspective. Use for a screen-as-window effect; gaze target selection belongs to eye tracking."
 ---
 
-# Atelier Head Tracking
+# Head-Coupled Perspective
 
 Reusable tracking mechanics from Trackerview. Preserve the user's requested design; its original UI is explicitly excluded. Under Atelier, Builder leads implementation, Experience Designer owns intentional controls and recovery, and Auditor owns measured validation. This skill works independently too; it does not require the other trackers.
 

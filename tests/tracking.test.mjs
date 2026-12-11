@@ -1,10 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {headPosition,offAxisFrustum} from '../skills/atelier-head-tracking/assets/head.mjs';
-import {GazeModel,OneEuro} from '../skills/atelier-eye-tracking/assets/gaze-model.mjs';
-import {eyeFeatures} from '../skills/atelier-eye-tracking/assets/eye-features.mjs';
-import {mouthSignals,MouthGate} from '../skills/atelier-mouth-tracking/assets/mouth.mjs';
-import {CameraSession} from '../skills/atelier-head-tracking/assets/camera-session.mjs';
+import {headPosition,offAxisFrustum} from '../library/features/tracking/head-coupled-perspective/assets/head.mjs';
+import {GazeModel,OneEuro} from '../library/features/tracking/webcam-gaze-input/assets/gaze-model.mjs';
+import {eyeFeatures} from '../library/features/tracking/webcam-gaze-input/assets/eye-features.mjs';
+import {mouthSignals,MouthGate} from '../library/features/tracking/mouth-expression-input/assets/mouth.mjs';
+import {CameraSession} from '../library/features/tracking/head-coupled-perspective/assets/camera-session.mjs';
 function face(){const lm=Array.from({length:478},()=>({x:.5,y:.5}));
 for(const [i,x,y] of [[33,.3,.5],[133,.45,.5],[159,.375,.47],[145,.375,.53],[468,.375,.5],[263,.7,.5],[362,.55,.5],[386,.625,.47],[374,.625,.53],[473,.625,.5]])lm[i]={x,y};
 return {faceLandmarks:[lm],faceBlendshapes:[{categories:[{categoryName:'mouthSmileLeft',score:.8},{categoryName:'mouthSmileRight',score:.6},{categoryName:'jawOpen',score:.3}]}]};}

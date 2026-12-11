@@ -1,9 +1,9 @@
 ---
-name: atelier-mouth-tracking
+name: mouth-expression-input
 description: "Extract smile and jaw-open signals from webcam face blendshapes and map them to intentional controls or animation. Use for mouth-expression input, not speech recognition or emotion inference."
 ---
 
-# Atelier Mouth Tracking
+# Mouth Expression Input
 
 Reusable tracking mechanics from Trackerview. Preserve the user's requested design; its original UI is explicitly excluded. Under Atelier, Builder leads implementation, Experience Designer owns intentional controls and recovery, and Auditor owns measured validation. This skill works independently too; it does not require the other trackers.
 

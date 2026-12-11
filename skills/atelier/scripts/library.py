@@ -79,10 +79,10 @@ def index(root,cat):
  def esc(s):return str(s).replace('|','\\|').replace('\n',' ')
  lines=['# Atelier catalogue','','Generated from `catalogue.json` by `scripts/library.py index`. Do not edit by hand.','','Personal references shape desired output only within their recorded scope. Library imports are available ingredients, not endorsements of their style. `legacy-installed` means already installed, not security-reviewed. Staged/rejected items are excluded from normal retrieval.','','Search: `python3 <atelier>/scripts/library.py search "query" --role critic --track personal`','']
  for track,title in [('personal','Personal references'),('library','Reference libraries')]:
-  lines+=['## '+title,'','| Item | Type | Roles | Tags | Status / review | Summary |','| --- | --- | --- | --- | --- | --- |']
+  lines+=['## '+title,'','| Item | Collection / category | Type | Roles | Tags | Status / review | Summary |','| --- | --- | --- | --- | --- | --- | --- |']
   for x in sorted(cat['items'],key=lambda x:x['id']):
    if x['track']!=track:continue
-   lines.append('| '+ ' | '.join(map(esc,[x['id'],x['type'],', '.join(x['roles']),', '.join(x['tags']),x['status']+' / '+x['security']['status'],x['summary']]))+' |')
+   lines.append('| '+ ' | '.join(map(esc,[x['id'],' / '.join(filter(None,[x.get('collection'),x.get('category')])) or '—',x['type'],', '.join(x['roles']),', '.join(x['tags']),x['status']+' / '+x['security']['status'],x['summary']]))+' |')
   lines+=['']
  (root/'INDEX.md').write_text('\n'.join(lines))
 
@@ -204,7 +204,7 @@ def main():
    if x['status'] not in ({'active','legacy-installed','staged'} if args.include_staged else {'active','legacy-installed'}):continue
    if args.role and args.role not in x['roles']:continue
    if args.track and args.track!=x['track']:continue
-   hay=token_set(' '.join([x['id'],x['summary'],*x['tags'],*x['triggers']]))
+   hay=token_set(' '.join([x['id'],x['summary'],x.get('collection',''),x.get('category',''),*x['tags'],*x['triggers']]))
    score=len(query&hay)
    if score or not query:matches.append((score,x))
   print(json.dumps([x for _,x in sorted(matches,key=lambda t:(-t[0],t[1]['id']))[:20]],indent=2))

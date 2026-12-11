@@ -31,7 +31,7 @@ The project's design system takes precedence over personal taste, which takes pr
 
 ## Use
 
-Copy the coordinator and role directories under `skills/` into your agent's skills directory. Add supporting specialists as needed. Merge existing installations deliberately rather than overwriting a curated library.
+Copy the coordinator and role directories under `skills/` into your agent's skills directory. Add supporting specialists as needed. Reusable features live under `library/features/<category>/`; copy each selected feature folder into the same flat installed skills directory for discovery. Merge existing installations deliberately rather than overwriting a curated library.
 
 Example requests:
 
