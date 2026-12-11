@@ -148,7 +148,7 @@
       "status": "active",
       "license": "No broad reuse licence declared.",
       "path": "../atelier-auditor",
-      "sha256": "b6bcb65d45434c5a9f1568106fb7816439e2f626c5bf1201b3b1eacc708f9313",
+      "sha256": "0f6289adb8be6f0c79c52e9945a7b5f82e308ee821efeb3e32964e44988e7e70",
       "security": {
         "status": "local-authored",
         "note": "Public-core instructions or owner-authorized reviewed extraction. Runtime dependencies and live camera behavior not audited."
@@ -222,7 +222,7 @@
       "status": "active",
       "license": "No broad reuse licence declared.",
       "path": "../atelier-critic",
-      "sha256": "f8f0ef33ae8b0ce0ecb4b8094e6b01fd2afb28fec92ac6aa550793952fddcd54",
+      "sha256": "b4e1c617bef7303159a492a9a644d4b3c4284c8ff1d22032d5930f18fd2a851e",
       "security": {
         "status": "local-authored",
         "note": "Public-core instructions or owner-authorized reviewed extraction. Runtime dependencies and live camera behavior not audited."
@@ -259,7 +259,7 @@
       "status": "active",
       "license": "No broad reuse licence declared.",
       "path": "../atelier-curator",
-      "sha256": "f191eb3c2231ac56132a44e9e79fe4bc593c96d9dc4f7f3af9d47c9abae236df",
+      "sha256": "288a476fff1b7ac850b0cc01f23db8f407b2ea105313843443b7f902efb4dc97",
       "security": {
         "status": "local-authored",
         "note": "Public-core instructions or owner-authorized reviewed extraction. Runtime dependencies and live camera behavior not audited."

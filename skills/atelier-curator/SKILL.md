@@ -13,6 +13,8 @@ For find, query the task's role, subject, medium, stack, and constraints. Inspec
 
 For ingest, one natural-language request should carry through acquisition, classification, duplicate/overlap review, pinned snapshot, security review, index generation, and evals where the required evidence is available. Keep any failed or incomplete item staged and explain the specific blocker. Never execute imported scripts to discover whether they are safe. Do not assume a `skill-review` dependency exists; use the documented manual review process when absent.
 
+When the user points at a design they like ("save this", "I like this site"), use the personal fast path: `library.py save` with `--capture URL` or existing screenshots, plus `--reason` in the user's own words and `--context` for where it applies. It is active immediately because it accepts only images and capture metadata; anything else is refused and goes through full intake. If no reason was given, save anyway and offer a one-line interpretation; do not write it as their reason.
+
 Skills, articles, components, and exemplars retain distinct types. Store a standard record around the original material instead of turning every source into an instruction. An exemplar includes a screenshot and the user's reason for liking it; inferred reasons remain unconfirmed. Preserve licenses and source attribution. Third-party packages must be reviewed and installed in the actual target project when needed; they are not bundled with this framework.
 
 ## Optional library material

@@ -36,6 +36,8 @@ Critic owns taste judgments; Auditor owns measured checks. Keep their conclusion
 
 Critic must inspect rendered output. A full responsive page critique normally uses narrow, medium, and wide screenshots (for example 390, 768, 1440 px), plus relevant states. A component uses its actual container sizes. Provided screenshots are valid evidence within their limits. If rendering is unavailable, return a provisional assessment and list what is unverified; code inspection is not a visual verdict.
 
+`python3 <atelier>/scripts/capture.py TARGET --out DIR` produces this evidence in one call: fold and full-page screenshots at 390, 768 and 1440 px, plus `capture.json` with target, time, browser, file hashes, console errors and horizontal overflow per width. Add `--dark` or `--reduced-motion` for those states. Prefer it to ad-hoc browser steps when Playwright is available; another browser tool is fine when it is not. Console errors and overflow are measured facts for Auditor, not taste.
+
 Auditor records target/revision, environment, method/tool version where available, criterion, evidence, and pass/fail/untested. Test viewport, input, and state behavior that the scope actually changes. Use current authoritative requirements when making conformance claims. Never turn a missing tool into a pass.
 
 Use available browser and generation tools according to their instructions. Do not require a particular browser library or seek API credentials merely because a source skill prescribes them. Screenshot/image edits use the available image-editing workflow. For reduced motion, preserve state and information with minimal movement; indicate ongoing work with text or static progress where animation would be distracting.
