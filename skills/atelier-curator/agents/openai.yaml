@@ -1,0 +1,4 @@
+interface:
+  display_name: "Atelier Curator"
+  short_description: "Ingest and retrieve trusted design material"
+  default_prompt: "Use $atelier-curator for this task within the requested scope."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Atelier Prototype"
+  short_description: "Build scoped visual and interaction experiments"
+  default_prompt: "Use $atelier-prototype for this task within the requested scope."

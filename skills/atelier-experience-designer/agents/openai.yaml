@@ -1,0 +1,4 @@
+interface:
+  display_name: "Atelier Experience Designer"
+  short_description: "Design understandable flows and recovery"
+  default_prompt: "Use $atelier-experience-designer for this task within the requested scope."

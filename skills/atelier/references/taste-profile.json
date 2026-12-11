@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "confirmed_preferences": [],
+  "inferred_preferences": [],
+  "note": "Personal selections live in catalogue.json under track=personal. This profile contains only explicit cross-reference preferences with user confirmation evidence and supporting catalogue IDs. Bulk library imports never update it."
+}

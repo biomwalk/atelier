@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "framework_sha256": "1b91def0eb3676bde1a1de516b3b8f01d86c9d75841a85d9b9a9ec6a87912fac",
+  "suite_sha256": "ef66d4cf9bfddd32e601824ea5d2a0f99bcf48c0062eb0191b3375363875d071",
+  "evaluator": "tracking_forward_review public-core plan pass; public coordinator, seven roles, Animator, Prototype and prompts read; no public baseline read",
+  "method": "independent routing-and-behavior-plan review",
+  "case_count": 20,
+  "failures": [],
+  "limitations": "Checks submitted routing decisions and rubric attestations; not a browser execution or security proof."
+}

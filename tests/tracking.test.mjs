@@ -1,0 +1,26 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {headPosition,offAxisFrustum} from '../skills/atelier-head-tracking/assets/head.mjs';
+import {GazeModel,OneEuro} from '../skills/atelier-eye-tracking/assets/gaze-model.mjs';
+import {eyeFeatures} from '../skills/atelier-eye-tracking/assets/eye-features.mjs';
+import {mouthSignals,MouthGate} from '../skills/atelier-mouth-tracking/assets/mouth.mjs';
+import {CameraSession} from '../skills/atelier-head-tracking/assets/camera-session.mjs';
+function face(){const lm=Array.from({length:478},()=>({x:.5,y:.5}));
+for(const [i,x,y] of [[33,.3,.5],[133,.45,.5],[159,.375,.47],[145,.375,.53],[468,.375,.5],[263,.7,.5],[362,.55,.5],[386,.625,.47],[374,.625,.53],[473,.625,.5]])lm[i]={x,y};
+return {faceLandmarks:[lm],faceBlendshapes:[{categories:[{categoryName:'mouthSmileLeft',score:.8},{categoryName:'mouthSmileRight',score:.6},{categoryName:'jawOpen',score:.3}]}]};}
+test('head geometry centred, signed, finite and rejects missing/coincident irises',()=>{const f=face(),h=headPosition(f,1280,720);assert.ok(Math.abs(h.x)<1e-8);assert.ok(h.z>0);f.faceLandmarks[0][468].x-=.1;f.faceLandmarks[0][473].x-=.1;assert.ok(headPosition(f,1280,720).x>0);assert.equal(headPosition({},1280,720),null);f.faceLandmarks[0][468]=f.faceLandmarks[0][473];assert.equal(headPosition(f,1280,720),null);});
+test('off-axis edges preserve screen plane rather than orbiting',()=>{const c=offAxisFrustum({x:0,y:0,z:.6},.3,.2),r=offAxisFrustum({x:.05,y:0,z:.6},.3,.2);assert.equal(c.left,-c.right);assert.ok(r.left<c.left&&r.right<c.right);assert.equal(offAxisFrustum({x:0,y:0,z:0},.3,.2),null);});
+test('iris features remain centred and tolerate missing faces',()=>{const f=face(),h=headPosition(f,1280,720),e=eyeFeatures(f,1280,720,h);assert.ok(Math.abs(e.u)<1e-8);assert.ok(e.open>0);assert.equal(eyeFeatures({},1280,720,h),null);});
+const features=(u,v)=>({u,v,open:.3,yaw:0,pitch:0,hx:0,hy:0,hz:.6});
+test('gaze fits synthetic mapping; clearing invalidates old calibration',()=>{const g=new GazeModel();assert.equal(g.predict(features(0,0),0),null);for(let y=-2;y<=2;y++)for(let x=-2;x<=2;x++)g.addSample(features(x/10,y/10),{x:.5+x/10,y:.5+y/10});assert.ok(g.fit()<.02);const p=g.predict(features(.15,-.15),0,false);assert.ok(Math.abs(p.x-.65)<.03&&Math.abs(p.y-.35)<.03);assert.equal(g.addSample(features(NaN,0),{x:0,y:0}),false);g.clear();assert.equal(g.calibrated,false);assert.equal(g.fit(),null);});
+test('filter reset discards stale derivative',()=>{const f=new OneEuro();f.filter(0,0);f.filter(100,.01);f.reset();assert.equal(f.filter(3,4),3);assert.equal(f.dx,0);});
+test('mouth extracts coefficients and no face is unavailable',()=>{assert.deepEqual(mouthSignals(face()),{smile:.7,jawOpen:.3});assert.equal(mouthSignals({}),null);assert.equal(mouthSignals({faceLandmarks:[[]]}),null);});
+test('mouth hysteresis and stale timeout release activation',()=>{const g=new MouthGate();for(let t=0;t<=500;t+=20)g.update({smile:1},t);assert.equal(g.active,true);g.update({smile:.3},520);assert.equal(g.active,true);assert.equal(g.update(null,800).active,false);assert.equal(g.update(null,820).available,false);});
+test('jaw and smile gates select distinct inputs',()=>{const g=new MouthGate({signal:'jawOpen'});for(let t=0;t<800;t+=20)g.update({smile:1,jawOpen:0},t);assert.equal(g.active,false);});
+function setup(factory){let stopped=0,closed=0,calls=0;const stream={getTracks:()=>[{stop(){stopped++}}]};const video={srcObject:null,readyState:2,currentTime:1,play:async()=>{}};const model={close(){closed++},detectForVideo(){calls++;return {faceLandmarks:[]}}};const s=new CameraSession(video,factory||(()=>Promise.resolve(model)),{getUserMedia:async()=>stream});return {s,video,counts:()=>({stopped,closed,calls})};}
+test('camera deduplicates starts/frames and releases hardware',async()=>{const {s,video,counts}=setup();const a=s.start(),b=s.start();assert.equal(a,b);await a;assert.ok(s.update(1));assert.equal(s.update(2),null);video.currentTime++;assert.ok(s.update(3));s.stop();assert.deepEqual(counts(),{stopped:1,closed:1,calls:2});assert.equal(video.srcObject,null);});
+test('failed model startup releases camera',async()=>{const {s,video,counts}=setup(async()=>{throw new Error('model unavailable')});await assert.rejects(s.start());assert.equal(counts().stopped,1);assert.equal(video.srcObject,null);});
+test('stop during pending acquisition does not leak stream',async()=>{let resolve,stopped=0;const v={srcObject:null};const s=new CameraSession(v,async()=>({}),{getUserMedia:()=>new Promise(r=>resolve=r)});const p=s.start();s.stop();resolve({getTracks:()=>[{stop(){stopped++}}]});await assert.rejects(p,/cancelled/);assert.equal(stopped,1);assert.equal(v.srcObject,null);});
+
+test('mouth transition waits for fresh detection without slowing smoothing',()=>{const g=new MouthGate();g.update({smile:1},0);g.update(null,20);g.update(null,40);assert.equal(g.update(null,60).active,false);const x=g.update({smile:1},80);assert.equal(x.available,true);assert.equal(x.active,true);});
+test('gaze ignores absent extracted features',()=>{const g=new GazeModel();assert.equal(g.addSample(null,{x:.5,y:.5}),false);assert.equal(g.predict(null,1),null);});

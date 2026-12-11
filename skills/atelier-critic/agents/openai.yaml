@@ -1,0 +1,4 @@
+interface:
+  display_name: "Atelier Critic"
+  short_description: "Review visual identity, rhythm, and craft"
+  default_prompt: "Use $atelier-critic for this task within the requested scope."

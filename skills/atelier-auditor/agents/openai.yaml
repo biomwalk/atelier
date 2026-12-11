@@ -1,0 +1,4 @@
+interface:
+  display_name: "Atelier Auditor"
+  short_description: "Check requirements with reproducible evidence"
+  default_prompt: "Use $atelier-auditor for this task within the requested scope."

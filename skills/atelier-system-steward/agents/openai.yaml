@@ -1,0 +1,4 @@
+interface:
+  display_name: "Atelier System Steward"
+  short_description: "Maintain tokens and reusable component contracts"
+  default_prompt: "Use $atelier-system-steward for this task within the requested scope."

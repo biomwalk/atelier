@@ -1,0 +1,4 @@
+interface:
+  display_name: "Atelier Art Director"
+  short_description: "Set visual direction and explore alternatives"
+  default_prompt: "Use $atelier-art-director for this task within the requested scope."

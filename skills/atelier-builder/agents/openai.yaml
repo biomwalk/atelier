@@ -1,0 +1,4 @@
+interface:
+  display_name: "Atelier Builder"
+  short_description: "Implement UI changes in the existing stack"
+  default_prompt: "Use $atelier-builder for this task within the requested scope."

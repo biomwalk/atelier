@@ -1,0 +1,4 @@
+interface:
+  display_name: "Atelier"
+  short_description: "Route design work and grow the design library"
+  default_prompt: "Use $atelier for this task within the requested scope."

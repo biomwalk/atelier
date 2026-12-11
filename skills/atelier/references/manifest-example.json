@@ -1,0 +1,21 @@
+{
+  "id": "example-personal-reference",
+  "title": "Example personal design reference",
+  "type": "exemplar",
+  "track": "personal",
+  "summary": "Replace with the actual design and applicable context.",
+  "source": "https://example.com/reference",
+  "revision": "capture:YYYY-MM-DD; snapshot hash is computed by stage",
+  "roles": ["art-director", "critic"],
+  "tags": ["editorial", "website"],
+  "triggers": ["Explore editorial website composition"],
+  "exclusions": ["Not a universal style for product dashboards"],
+  "dependencies": [],
+  "license": "Record actual licence or reference-only status",
+  "taste": {
+    "selection": "user-selected",
+    "user_reason": "Use the user's actual words; leave empty if not supplied.",
+    "agent_interpretation": "Keep inferred reasons here, not in confirmed_preferences.",
+    "confirmed_preferences": []
+  }
+}

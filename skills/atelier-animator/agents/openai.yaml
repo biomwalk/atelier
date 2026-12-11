@@ -1,0 +1,4 @@
+interface:
+  display_name: "Atelier Animator"
+  short_description: "Design and refine motion and interaction"
+  default_prompt: "Use $atelier-animator to help with this design task."

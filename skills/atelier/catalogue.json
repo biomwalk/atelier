@@ -1,0 +1,532 @@
+{
+  "schema_version": 1,
+  "tracks": {
+    "personal": "Individually selected references shaping the user’s desired output within recorded context.",
+    "library": "Bulk imports and reusable resources; inclusion is not style endorsement."
+  },
+  "items": [
+    {
+      "id": "atelier",
+      "title": "Atelier",
+      "type": "skill",
+      "track": "library",
+      "summary": "Coordinate design critiques, audits, tweaks, prototypes, builds, design-system work, and library ingestion through seven Atelier roles. Select only the roles and specialists needed for the request.",
+      "source": "local:atelier-public-core",
+      "revision": "public-core-v1",
+      "roles": [
+        "art-director",
+        "auditor",
+        "builder",
+        "critic",
+        "curator",
+        "experience-designer",
+        "system-steward"
+      ],
+      "tags": [
+        "atelier",
+        "framework"
+      ],
+      "triggers": [
+        "Coordinate design critiques, audits, tweaks, prototypes, builds, design-system work, and library ingestion through seven Atelier roles. Select only the roles and specialists needed for the request."
+      ],
+      "exclusions": [
+        "Scope and precedence are defined in Atelier contract.md."
+      ],
+      "dependencies": [],
+      "status": "active",
+      "license": "No broad reuse licence declared.",
+      "path": ".",
+      "hash_scope": "SKILL.md",
+      "sha256": "6b50e146b2fac81a12d1457c0e9387bfbbaf6325ffef64e18d4cb16a4a42bc5e",
+      "security": {
+        "status": "local-authored",
+        "note": "Public-core instructions or owner-authorized reviewed extraction. Runtime dependencies and live camera behavior not audited."
+      },
+      "taste": {
+        "selection": "implementation-resource",
+        "user_reason": "",
+        "agent_interpretation": "",
+        "confirmed_preferences": []
+      }
+    },
+    {
+      "id": "atelier-animator",
+      "title": "Atelier Animator",
+      "type": "skill",
+      "track": "library",
+      "summary": "Design, implement, or review interface motion using interaction-design principles, Emil Kowalski, GSAP, and Three.js specialists. Use for transitions, gestures, scroll choreography, or interactive 3D.",
+      "source": "local:atelier-public-core",
+      "revision": "public-core-v1",
+      "roles": [
+        "builder"
+      ],
+      "tags": [
+        "atelier",
+        "framework"
+      ],
+      "triggers": [
+        "Design, implement, or review interface motion using interaction-design principles, Emil Kowalski, GSAP, and Three.js specialists. Use for transitions, gestures, scroll choreography, or interactive 3D."
+      ],
+      "exclusions": [
+        "Scope and precedence are defined in Atelier contract.md."
+      ],
+      "dependencies": [],
+      "status": "active",
+      "license": "No broad reuse licence declared.",
+      "path": "../atelier-animator",
+      "sha256": "926c12c5c31f25d9b86643ae2eecdfa5e1a4ca9c9064dabba41188de0ce31f07",
+      "security": {
+        "status": "local-authored",
+        "note": "Public-core instructions or owner-authorized reviewed extraction. Runtime dependencies and live camera behavior not audited."
+      },
+      "taste": {
+        "selection": "implementation-resource",
+        "user_reason": "",
+        "agent_interpretation": "",
+        "confirmed_preferences": []
+      }
+    },
+    {
+      "id": "atelier-art-director",
+      "title": "Atelier Art Director",
+      "type": "skill",
+      "track": "library",
+      "summary": "Set visual direction for new designs, redesigns, and visual prototypes. Own composition, character, typography, palette, and imagery; use Critic to evaluate an existing result.",
+      "source": "local:atelier-public-core",
+      "revision": "public-core-v1",
+      "roles": [
+        "art-director"
+      ],
+      "tags": [
+        "atelier",
+        "role"
+      ],
+      "triggers": [
+        "Set visual direction for new designs, redesigns, and visual prototypes. Own composition, character, typography, palette, and imagery; use Critic to evaluate an existing result."
+      ],
+      "exclusions": [
+        "Scope and precedence are defined in Atelier contract.md."
+      ],
+      "dependencies": [],
+      "status": "active",
+      "license": "No broad reuse licence declared.",
+      "path": "../atelier-art-director",
+      "sha256": "d6ecd8c4448ec4d9755832735cb902890e2d69bd4ce21b48f6f84ca87fce52d3",
+      "security": {
+        "status": "local-authored",
+        "note": "Public-core instructions or owner-authorized reviewed extraction. Runtime dependencies and live camera behavior not audited."
+      },
+      "taste": {
+        "selection": "implementation-resource",
+        "user_reason": "",
+        "agent_interpretation": "",
+        "confirmed_preferences": []
+      }
+    },
+    {
+      "id": "atelier-auditor",
+      "title": "Atelier Auditor",
+      "type": "skill",
+      "track": "library",
+      "summary": "Verify checkable interface requirements: accessibility, contrast, responsive behavior, performance, and functional states. Report measured pass, fail, or untested results, separate from aesthetic opinion.",
+      "source": "local:atelier-public-core",
+      "revision": "public-core-v1",
+      "roles": [
+        "auditor"
+      ],
+      "tags": [
+        "atelier",
+        "role"
+      ],
+      "triggers": [
+        "Verify checkable interface requirements: accessibility, contrast, responsive behavior, performance, and functional states. Report measured pass, fail, or untested results, separate from aesthetic opinion."
+      ],
+      "exclusions": [
+        "Scope and precedence are defined in Atelier contract.md."
+      ],
+      "dependencies": [],
+      "status": "active",
+      "license": "No broad reuse licence declared.",
+      "path": "../atelier-auditor",
+      "sha256": "7915bd67ace1d92a4b95172155ddb1dfe3919ca992e6b6612486c3941fe85725",
+      "security": {
+        "status": "local-authored",
+        "note": "Public-core instructions or owner-authorized reviewed extraction. Runtime dependencies and live camera behavior not audited."
+      },
+      "taste": {
+        "selection": "implementation-resource",
+        "user_reason": "",
+        "agent_interpretation": "",
+        "confirmed_preferences": []
+      }
+    },
+    {
+      "id": "atelier-builder",
+      "title": "Atelier Builder",
+      "type": "skill",
+      "track": "library",
+      "summary": "Implement approved or requested UI, design tweaks, and runnable prototypes within the current stack. Own code changes, component integration, and verification of changed behavior.",
+      "source": "local:atelier-public-core",
+      "revision": "public-core-v1",
+      "roles": [
+        "builder"
+      ],
+      "tags": [
+        "atelier",
+        "role"
+      ],
+      "triggers": [
+        "Implement approved or requested UI, design tweaks, and runnable prototypes within the current stack. Own code changes, component integration, and verification of changed behavior."
+      ],
+      "exclusions": [
+        "Scope and precedence are defined in Atelier contract.md."
+      ],
+      "dependencies": [],
+      "status": "active",
+      "license": "No broad reuse licence declared.",
+      "path": "../atelier-builder",
+      "sha256": "380062c3ebb30ac5346250be46e18bc0ead7dae9401d3da8ac096af01ca28a02",
+      "security": {
+        "status": "local-authored",
+        "note": "Public-core instructions or owner-authorized reviewed extraction. Runtime dependencies and live camera behavior not audited."
+      },
+      "taste": {
+        "selection": "implementation-resource",
+        "user_reason": "",
+        "agent_interpretation": "",
+        "confirmed_preferences": []
+      }
+    },
+    {
+      "id": "atelier-critic",
+      "title": "Atelier Critic",
+      "type": "skill",
+      "track": "library",
+      "summary": "Give evidence-backed visual opinions on hierarchy, rhythm, identity, coherence, and finish. Use for design critique and unslopping; measured compliance checks belong to Auditor.",
+      "source": "local:atelier-public-core",
+      "revision": "public-core-v1",
+      "roles": [
+        "critic"
+      ],
+      "tags": [
+        "atelier",
+        "role"
+      ],
+      "triggers": [
+        "Give evidence-backed visual opinions on hierarchy, rhythm, identity, coherence, and finish. Use for design critique and unslopping; measured compliance checks belong to Auditor."
+      ],
+      "exclusions": [
+        "Scope and precedence are defined in Atelier contract.md."
+      ],
+      "dependencies": [],
+      "status": "active",
+      "license": "No broad reuse licence declared.",
+      "path": "../atelier-critic",
+      "sha256": "979e6ccc410b2d643106c797249e2a02d6b02471ea80ff11e2f0e8bd02200cac",
+      "security": {
+        "status": "local-authored",
+        "note": "Public-core instructions or owner-authorized reviewed extraction. Runtime dependencies and live camera behavior not audited."
+      },
+      "taste": {
+        "selection": "implementation-resource",
+        "user_reason": "",
+        "agent_interpretation": "",
+        "confirmed_preferences": []
+      }
+    },
+    {
+      "id": "atelier-curator",
+      "title": "Atelier Curator",
+      "type": "skill",
+      "track": "library",
+      "summary": "Ingest or find skills, components, articles, and visual exemplars in Atelier. Own duplicate detection, provenance, version pinning, review status, catalogue tags, and the confirmed taste profile.",
+      "source": "local:atelier-public-core",
+      "revision": "public-core-v1",
+      "roles": [
+        "curator"
+      ],
+      "tags": [
+        "atelier",
+        "role"
+      ],
+      "triggers": [
+        "Ingest or find skills, components, articles, and visual exemplars in Atelier. Own duplicate detection, provenance, version pinning, review status, catalogue tags, and the confirmed taste profile."
+      ],
+      "exclusions": [
+        "Scope and precedence are defined in Atelier contract.md."
+      ],
+      "dependencies": [],
+      "status": "active",
+      "license": "No broad reuse licence declared.",
+      "path": "../atelier-curator",
+      "sha256": "ee76cbe4d26327bdbc3ec556cb4a0c13d4dabc045efdbc4f5bb6c99ff916f13b",
+      "security": {
+        "status": "local-authored",
+        "note": "Public-core instructions or owner-authorized reviewed extraction. Runtime dependencies and live camera behavior not audited."
+      },
+      "taste": {
+        "selection": "implementation-resource",
+        "user_reason": "",
+        "agent_interpretation": "",
+        "confirmed_preferences": []
+      }
+    },
+    {
+      "id": "atelier-experience-designer",
+      "title": "Atelier Experience Designer",
+      "type": "skill",
+      "track": "library",
+      "summary": "Design and evaluate task flows, information architecture, UX copy, states, and recovery. Use for confusing navigation, forms, onboarding, or prototypes testing comprehension and completion.",
+      "source": "local:atelier-public-core",
+      "revision": "public-core-v1",
+      "roles": [
+        "experience-designer"
+      ],
+      "tags": [
+        "atelier",
+        "role"
+      ],
+      "triggers": [
+        "Design and evaluate task flows, information architecture, UX copy, states, and recovery. Use for confusing navigation, forms, onboarding, or prototypes testing comprehension and completion."
+      ],
+      "exclusions": [
+        "Scope and precedence are defined in Atelier contract.md."
+      ],
+      "dependencies": [],
+      "status": "active",
+      "license": "No broad reuse licence declared.",
+      "path": "../atelier-experience-designer",
+      "sha256": "eef76298c4cd27ee9dec97fdd42dc51ebe2e4bf93bd3b810a2bb9a6e3cd4a8b7",
+      "security": {
+        "status": "local-authored",
+        "note": "Public-core instructions or owner-authorized reviewed extraction. Runtime dependencies and live camera behavior not audited."
+      },
+      "taste": {
+        "selection": "implementation-resource",
+        "user_reason": "",
+        "agent_interpretation": "",
+        "confirmed_preferences": []
+      }
+    },
+    {
+      "id": "atelier-eye-tracking",
+      "title": "Atelier Eye Tracking",
+      "type": "skill",
+      "track": "library",
+      "summary": "Calibrated iris-feature regression for approximate gaze input.",
+      "source": "https://github.com/biomwalk/TrackerView-site-",
+      "revision": "3c43be7c6a89a38f68d639b488392cbac8da2cfd:eye-extraction-v1",
+      "roles": [
+        "builder",
+        "experience-designer",
+        "auditor"
+      ],
+      "tags": [
+        "webcam",
+        "mediapipe",
+        "eye-tracking",
+        "javascript",
+        "interaction"
+      ],
+      "triggers": [
+        "Implement eye tracking from webcam",
+        "Calibrate gaze targets and dwell selection"
+      ],
+      "exclusions": [
+        "No Trackerview UI or visual assets",
+        "Not a personal taste endorsement",
+        "No live-camera accuracy claim",
+        "Does not grant camera or consequential-action authorization"
+      ],
+      "dependencies": [
+        "MediaPipe Tasks Vision and matching WASM/model installed in target project; not bundled"
+      ],
+      "license": "Owner-authorized extraction/publication; no broad reuse licence declared. Vendor SDK/model terms separate.",
+      "status": "active",
+      "path": "../atelier-eye-tracking",
+      "sha256": "16bf91529562a1fbecd569f7674cb22726e76ed3a19a447ae47d0520e6e35732",
+      "security": {
+        "status": "local-authored",
+        "note": "Public-core instructions or owner-authorized reviewed extraction. Runtime dependencies and live camera behavior not audited."
+      },
+      "taste": {
+        "selection": "implementation-resource",
+        "user_reason": "",
+        "agent_interpretation": "",
+        "confirmed_preferences": []
+      }
+    },
+    {
+      "id": "atelier-head-tracking",
+      "title": "Atelier Head Tracking",
+      "type": "skill",
+      "track": "library",
+      "summary": "Head position and asymmetric projection for an immersive screen-as-window effect.",
+      "source": "https://github.com/biomwalk/TrackerView-site-",
+      "revision": "3c43be7c6a89a38f68d639b488392cbac8da2cfd:head-extraction-v1",
+      "roles": [
+        "builder",
+        "experience-designer",
+        "auditor"
+      ],
+      "tags": [
+        "webcam",
+        "mediapipe",
+        "head-tracking",
+        "javascript",
+        "interaction"
+      ],
+      "triggers": [
+        "Implement head tracking from webcam",
+        "Create head-coupled off-axis perspective"
+      ],
+      "exclusions": [
+        "No Trackerview UI or visual assets",
+        "Not a personal taste endorsement",
+        "No live-camera accuracy claim",
+        "Does not grant camera or consequential-action authorization"
+      ],
+      "dependencies": [
+        "MediaPipe Tasks Vision and matching WASM/model installed in target project; not bundled"
+      ],
+      "license": "Owner-authorized extraction/publication; no broad reuse licence declared. Vendor SDK/model terms separate.",
+      "status": "active",
+      "path": "../atelier-head-tracking",
+      "sha256": "c86787bad6c8059c3e5db9dac7157ce73cfc9b16e970c113277eeba8c4dffa0d",
+      "security": {
+        "status": "local-authored",
+        "note": "Public-core instructions or owner-authorized reviewed extraction. Runtime dependencies and live camera behavior not audited."
+      },
+      "taste": {
+        "selection": "implementation-resource",
+        "user_reason": "",
+        "agent_interpretation": "",
+        "confirmed_preferences": []
+      }
+    },
+    {
+      "id": "atelier-mouth-tracking",
+      "title": "Atelier Mouth Tracking",
+      "type": "skill",
+      "track": "library",
+      "summary": "Smile and jaw-open coefficients with smooth hysteresis and stale-input release.",
+      "source": "https://github.com/biomwalk/TrackerView-site-",
+      "revision": "3c43be7c6a89a38f68d639b488392cbac8da2cfd:mouth-extraction-v1",
+      "roles": [
+        "builder",
+        "experience-designer",
+        "auditor"
+      ],
+      "tags": [
+        "webcam",
+        "mediapipe",
+        "mouth-tracking",
+        "javascript",
+        "interaction"
+      ],
+      "triggers": [
+        "Implement mouth tracking from webcam",
+        "Drive an effect with smile or jaw opening"
+      ],
+      "exclusions": [
+        "No Trackerview UI or visual assets",
+        "Not a personal taste endorsement",
+        "No live-camera accuracy claim",
+        "Does not grant camera or consequential-action authorization"
+      ],
+      "dependencies": [
+        "MediaPipe Tasks Vision and matching WASM/model installed in target project; not bundled"
+      ],
+      "license": "Owner-authorized extraction/publication; no broad reuse licence declared. Vendor SDK/model terms separate.",
+      "status": "active",
+      "path": "../atelier-mouth-tracking",
+      "sha256": "57636849a2e4e7b142c39ebb671d623fc37cc7d133c932cba15c3147a918c3cd",
+      "security": {
+        "status": "local-authored",
+        "note": "Public-core instructions or owner-authorized reviewed extraction. Runtime dependencies and live camera behavior not audited."
+      },
+      "taste": {
+        "selection": "implementation-resource",
+        "user_reason": "",
+        "agent_interpretation": "",
+        "confirmed_preferences": []
+      }
+    },
+    {
+      "id": "atelier-prototype",
+      "title": "Atelier Prototype",
+      "type": "skill",
+      "track": "library",
+      "summary": "Build isolated visual, flow, state, or motion experiments within Atelier. Use when the user wants to compare alternatives or test a design question before production integration.",
+      "source": "local:atelier-public-core",
+      "revision": "public-core-v1",
+      "roles": [
+        "art-director",
+        "experience-designer",
+        "builder"
+      ],
+      "tags": [
+        "atelier",
+        "framework"
+      ],
+      "triggers": [
+        "Build isolated visual, flow, state, or motion experiments within Atelier. Use when the user wants to compare alternatives or test a design question before production integration."
+      ],
+      "exclusions": [
+        "Scope and precedence are defined in Atelier contract.md."
+      ],
+      "dependencies": [],
+      "status": "active",
+      "license": "No broad reuse licence declared.",
+      "path": "../atelier-prototype",
+      "sha256": "308c301d0d289b640393460af7d2dd538ba0f3c661514d4a431ccdd16716ad29",
+      "security": {
+        "status": "local-authored",
+        "note": "Public-core instructions or owner-authorized reviewed extraction. Runtime dependencies and live camera behavior not audited."
+      },
+      "taste": {
+        "selection": "implementation-resource",
+        "user_reason": "",
+        "agent_interpretation": "",
+        "confirmed_preferences": []
+      }
+    },
+    {
+      "id": "atelier-system-steward",
+      "title": "Atelier System Steward",
+      "type": "skill",
+      "track": "library",
+      "summary": "Maintain design tokens, reusable component contracts, patterns, and design-system documentation. Use for cross-screen consistency, duplicate components, token drift, or propagating approved system changes.",
+      "source": "local:atelier-public-core",
+      "revision": "public-core-v1",
+      "roles": [
+        "system-steward"
+      ],
+      "tags": [
+        "atelier",
+        "role"
+      ],
+      "triggers": [
+        "Maintain design tokens, reusable component contracts, patterns, and design-system documentation. Use for cross-screen consistency, duplicate components, token drift, or propagating approved system changes."
+      ],
+      "exclusions": [
+        "Scope and precedence are defined in Atelier contract.md."
+      ],
+      "dependencies": [],
+      "status": "active",
+      "license": "No broad reuse licence declared.",
+      "path": "../atelier-system-steward",
+      "sha256": "beedbeb56730cfe9f3953831093656e833dc1bcf41e18f8120f8df7f7e34d87b",
+      "security": {
+        "status": "local-authored",
+        "note": "Public-core instructions or owner-authorized reviewed extraction. Runtime dependencies and live camera behavior not audited."
+      },
+      "taste": {
+        "selection": "implementation-resource",
+        "user_reason": "",
+        "agent_interpretation": "",
+        "confirmed_preferences": []
+      }
+    }
+  ]
+}
