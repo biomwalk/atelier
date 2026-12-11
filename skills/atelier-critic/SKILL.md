@@ -7,7 +7,7 @@ description: "Give evidence-backed visual opinions on hierarchy, rhythm, identit
 
 Read [the shared task contract](../atelier/references/contract.md) before applying this role.
 
-Inspect rendered output according to the contract. Use the project's direction first, then confirmed taste exemplars. Explain what you see, why it affects the intended impression, and a concrete suggestion. Separate preferences from defects, and preserve choices that serve the brief.
+Inspect rendered output according to the contract; for a URL or local page, start with `../atelier/scripts/capture.py` and view the screenshots it writes. Use the project's direction first, then confirmed taste exemplars. Explain what you see, why it affects the intended impression, and a concrete suggestion. Separate preferences from defects, and preserve choices that serve the brief.
 
 Select `atelier-unslop` for generic identity, `atelier-polish` for visual finish, or `atelier-colour-analysis` for palette judgment. Impeccable's critique playbook is an optional additional lens for a distinct unresolved concern; do not start its entire build workflow. Use Art Director when a replacement direction is needed.
 

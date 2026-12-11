@@ -27,7 +27,7 @@ Atelier maintains two distinct collections:
 
 The project's design system takes precedence over personal taste, which takes precedence over general library defaults. Inferred preferences stay separate from preferences you have confirmed.
 
-“Ingest this” routes new material through classification, duplicate checks, source pinning, review and routing evaluations before making it available. Browse the [organised library](library/INDEX.md) for foundations, specialists, reusable features, recipes and workflows. The [catalogue](skills/atelier/INDEX.md) records routing and provenance; [library notes](docs/library.md) explain how to choose between overlapping resources.
+“Save this” stores a design you like in one step: Atelier screenshots it at three widths and records your reason (`library.py save`). Only screenshots qualify, so nothing needs review. “Ingest this” routes other new material through classification, duplicate checks, source pinning, review and routing evaluations before making it available. Browse the [organised library](library/INDEX.md) for foundations, specialists, reusable features, recipes and workflows. The [catalogue](skills/atelier/INDEX.md) records routing and provenance; [library notes](docs/library.md) explain how to choose between overlapping resources.
 
 ## Use
 
@@ -48,8 +48,11 @@ This repository contains the framework, 336 imported skills, six adapted special
 ```sh
 node --test tests/*.test.mjs
 python3 skills/atelier/scripts/test_library.py
+python3 skills/atelier/scripts/test_capture.py   # skips without a browser
 python3 skills/atelier/scripts/library.py validate
 ```
+
+Rendered evidence for Critic and Auditor: `python3 skills/atelier/scripts/capture.py <url-or-file> --out <dir>` (needs `pip install playwright` and `python3 -m playwright install chromium`, or an installed Chrome).
 
 [Baseline evaluations](skills/atelier/evals/README.md) check role routing, scope, precedence and evidence requirements. Component tests check their specific behavior; neither substitutes for verification in the target application.
 

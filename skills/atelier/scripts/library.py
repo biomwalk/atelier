@@ -136,6 +136,64 @@ def stage(root,cat,args):
  cat['items'].append(x);write(root/'catalogue.json',cat);index(root,cat)
  print(json.dumps({'id':x['id'],'status':'staged','path':str(store),'overlap_candidates':x['overlap_candidates'],'next':'Read source and scan.json; record review; run candidate baseline evals; promote only after pass.'},indent=2))
 
+IMAGES={'.png','.jpg','.jpeg','.webp','.gif'}
+def default_store():return os.environ.get('ATELIER_STORE') or str(Path.home()/'.codex/design-library/materials')
+
+def save(root,cat,args):
+ """Fast path for a personal reference: images, Atelier capture metadata and a generated note only.
+ Nothing in that material can run or carry instructions, so the script/instruction review and routing
+ evals that gate skills do not apply. Anything else must go through stage."""
+ if not re.fullmatch('[a-z0-9][a-z0-9-]{0,100}',args.id):raise ValueError('Invalid id')
+ if any(x['id']==args.id for x in cat['items']):raise ValueError('ID already exists')
+ store=Path(args.store).resolve()/args.id
+ if store.exists():raise ValueError('Material destination exists')
+ with tempfile.TemporaryDirectory() as tmp:
+  inputs=[Path(p) for p in args.input]
+  if args.capture:
+   sys.path.insert(0,str(Path(__file__).resolve().parent));import capture as cap
+   shots=Path(tmp)/'capture';cap.capture(args.capture,shots,full_page=not args.fold_only);inputs.append(shots)
+  picked=[]
+  for i in inputs:
+   if i.is_symlink() or not i.exists():raise ValueError('Missing or symlinked input: '+str(i))
+   for p in files(i):
+    if p.suffix.lower() in IMAGES:picked.append(p)
+    elif p.name=='capture.json':read(p);picked.append(p)
+    else:raise ValueError(f'{p.name} is not an image; the fast path takes screenshots only. Use `stage` for anything else.')
+  images=[p for p in picked if p.suffix.lower() in IMAGES]
+  if not images and not args.source:raise ValueError('Give a screenshot, --capture TARGET, or at least --source URL')
+  names=[p.name for p in picked]
+  if len(names)!=len(set(names)):raise ValueError('Two inputs share a file name; rename one')
+  h=hashlib.sha256()
+  for p in sorted(images,key=lambda p:p.name):h.update(p.read_bytes())
+  capture_sha=h.hexdigest() if images else None
+  dup=[x['id'] for x in cat['items'] if capture_sha and x.get('capture_sha256')==capture_sha]
+  if dup:raise ValueError('These screenshots are already saved as: '+', '.join(dup))
+  source=args.source or args.capture or 'local-screenshot'
+  today=datetime.date.today().isoformat();reason=(args.reason or '').strip()
+  material=Path(tmp)/'material';material.mkdir()
+  for p in picked:shutil.copy2(p,material/p.name)
+  note=['# '+args.title,'',f'- Source: {source}',f'- Saved: {today}',f'- Context: {args.context or "not recorded"}','','## Why the user selected it','',reason or '_No reason given. Offer an interpretation; do not treat silence as confirmation._']
+  if not images:note+=['','_Capture pending: no screenshot yet. Re-save with --capture to make this an exemplar._']
+  (material/'note.md').write_text('\n'.join(note)+'\n')
+  sha=digest(material)
+  x={'id':args.id,'title':args.title,'type':'exemplar' if images else 'reference','track':'personal',
+     'summary':(reason or args.title)[:240],'source':source,'revision':f'capture:{today}; sha256:{sha[:12]}',
+     'roles':args.roles or ['art-director','critic'],'tags':args.tags,
+     'triggers':[args.context] if args.context else ['Visual direction reference: '+args.title],
+     'exclusions':args.not_for or ['Shapes taste only within its recorded context; not a universal style.'],
+     'dependencies':[],'status':'active','license':'Personal reference only; not redistributable.',
+     'path':str(store/'material'),'sha256':sha,'capture_sha256':capture_sha,
+     'security':{'status':'no-executable-content','note':'Saved through the personal fast path: images, capture metadata and a generated note only.'},
+     'taste':{'selection':'user-selected','user_reason':reason,'agent_interpretation':'','confirmed_preferences':[]}}
+  if not images:x['capture']='pending'
+  errs=[e for e in validate({'items':[x]}) if not e.startswith('missing material')]
+  if errs:raise ValueError('; '.join(errs))
+  store.mkdir(parents=True);shutil.copytree(material,store/'material')
+ assert digest(store/'material')==sha
+ write(store/'manifest.json',x);cat['items'].append(x);write(root/'catalogue.json',cat);index(root,cat)
+ same=[y['id'] for y in cat['items'] if y['id']!=x['id'] and y['source']==source and source!='local-screenshot']
+ print(json.dumps({'id':x['id'],'type':x['type'],'status':'active','path':str(store),'images':len(images),'reason_recorded':bool(reason),'same_source_as':same},indent=2))
+
 def evaluate(root,args):
  suite=read(root/'evals/baseline.json');responses=read(args.responses)
  answers={x['id']:x for x in responses['answers']};failures=[]
@@ -186,16 +244,26 @@ def main():
  sub=parser.add_subparsers(dest='command',required=True)
  sub.add_parser('index');sub.add_parser('validate');sub.add_parser('fingerprint')
  p=sub.add_parser('search');p.add_argument('query');p.add_argument('--role',choices=sorted(ROLES));p.add_argument('--track',choices=sorted(TRACKS));p.add_argument('--include-staged',action='store_true')
- p=sub.add_parser('stage');p.add_argument('--input',required=True);p.add_argument('--manifest',required=True);p.add_argument('--store',default=str(Path.home()/'.codex/design-library/materials'))
+ p=sub.add_parser('stage');p.add_argument('--input',required=True);p.add_argument('--manifest',required=True);p.add_argument('--store',default=default_store())
+ p=sub.add_parser('save',help='personal reference fast path: screenshots + reason, active immediately')
+ p.add_argument('--id',required=True);p.add_argument('--title',required=True);p.add_argument('--input',nargs='*',default=[],help='screenshot files or folders')
+ p.add_argument('--capture',help='URL or HTML file to screenshot with capture.py');p.add_argument('--fold-only',action='store_true')
+ p.add_argument('--source',help='where the design lives (URL)');p.add_argument('--reason',help="the user's own words on why they like it")
+ p.add_argument('--context',help='where it applies, e.g. "editorial landing pages"');p.add_argument('--not-for',nargs='*',help='where it should not be applied')
+ p.add_argument('--tags',nargs='*',default=[]);p.add_argument('--roles',nargs='*',choices=sorted(ROLES));p.add_argument('--store',default=default_store())
  p=sub.add_parser('evaluate');p.add_argument('--responses',required=True);p.add_argument('--output',required=True);p.add_argument('--item')
  p=sub.add_parser('promote');p.add_argument('--item',required=True);p.add_argument('--review',required=True);p.add_argument('--eval',required=True)
  args=parser.parse_args();root=args.root.resolve();cat=read(root/'catalogue.json')
+ if args.command=='save': # resolve caller-relative paths before the chdir below
+  args.input=[str(Path(p).expanduser().resolve()) for p in args.input]
+  if args.capture and '://' not in args.capture and Path(args.capture).expanduser().exists():args.capture=str(Path(args.capture).expanduser().resolve())
  os.chdir(root) # Resolve portable catalogue paths relative to its location, not the caller.
  if args.command=='index':index(root,cat)
  elif args.command=='validate':
   errors=validate(cat);print(json.dumps({'items':len(cat['items']),'errors':errors},indent=2));return bool(errors)
  elif args.command=='fingerprint':print(fingerprint(root))
  elif args.command=='stage':stage(root,cat,args)
+ elif args.command=='save':save(root,cat,args)
  elif args.command=='evaluate':return evaluate(root,args)
  elif args.command=='promote':promote(root,cat,args)
  elif args.command=='search':
